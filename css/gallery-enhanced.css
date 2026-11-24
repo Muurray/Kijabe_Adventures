@@ -320,6 +320,51 @@
   line-height: 1.6;
 }
 
+.video-share-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding: 0.6rem 0.9rem;
+  border: 0;
+  border-radius: 6px;
+  background: var(--primary);
+  color: #fff;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.video-share-button:hover,
+.video-share-button:focus-visible {
+  background: var(--primary-dark);
+}
+
+.video-share-status {
+  margin: 0.5rem 0 0;
+  color: #45634c;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.video-share-status:empty {
+  display: none;
+}
+
+.footer-copyright-notice {
+  max-width: 900px;
+  margin: 1rem auto;
+  color: #d1d5db;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.footer-copyright-notice a {
+  color: #e5e7eb;
+}
+
 /* Video Transcript Styles */
 .video-transcript {
   background: #f8faf7;
