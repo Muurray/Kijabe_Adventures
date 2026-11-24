@@ -221,40 +221,136 @@ xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
     <priority>0.8</priority>
   </url>
   
-<url>
+  <url>
     <loc>https://kijabeadventures.com/gallery.html</loc>
-
-    <lastmod>2026-07-30</lastmod>
-
+    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
-
     <priority>0.8</priority>
 
     <video:video>
-
-        <video:thumbnail_loc>
-            https://kijabeadventures.com/images/video-thumbnails/kijabe-hills-hike.png
-        </video:thumbnail_loc>
-
-        <video:title>
-            Post-Hike Stretching Exercises | Kijabe Adventures
-        </video:title>
-
-        <video:description>
-            Watch hikers perform essential post-hike stretching exercises after completing a guided Kijabe Hills hiking adventure. Learn simple recovery techniques that reduce muscle soreness and improve flexibility after hiking.
-        </video:description>
-
-        <video:content_loc>
-            https://kijabeadventures.com/videos/site1.mp4
-        </video:content_loc>
-
-        <video:duration>23</video:duration>
-
-        <video:publication_date>
-            2026-07-30T09:00:00+03:00
-        </video:publication_date>
-
+      <video:thumbnail_loc>https://kijabeadventures.com/images/video-thumbnails/kijabe-hills-hike.png</video:thumbnail_loc>
+      <video:title>Kijabe Hills Guided Hiking Adventure | Kijabe Adventures</video:title>
+      <video:description>Follow scenic forest trails, explore Great Rift Valley viewpoints, and experience a guided day hike with local experts.</video:description>
+      <video:content_loc>https://kijabeadventures.com/videos/site1.mp4</video:content_loc>
     </video:video>
 
-</url>
+    <video:video>
+      <video:thumbnail_loc>https://kijabeadventures.com/images/social/gallery-kijabe-adventures.png</video:thumbnail_loc>
+      <video:title>Post-Hike Recovery Stretches | Kijabe Adventures</video:title>
+      <video:description>Cool down after a trail day with guided stretches that support flexibility and help ease muscle stiffness.</video:description>
+      <video:content_loc>https://kijabeadventures.com/videos/post-hike-stretches.mp4</video:content_loc>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://kijabeadventures.com/images/social/gallery-kijabe-adventures.png</video:thumbnail_loc>
+      <video:title>Hiking Kijabe Hills | Kijabe Adventures</video:title>
+      <video:description>Explore forest trails and Great Rift Valley scenery around Kijabe Hills.</video:description>
+      <video:content_loc>https://kijabeadventures.com/videos/hiking-kijabe-hills.mp4</video:content_loc>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://kijabeadventures.com/images/social/gallery-kijabe-adventures.png</video:thumbnail_loc>
+      <video:title>Waterfalls Hike Site 6 | Kijabe Adventures</video:title>
+      <video:description>Watch the Waterfalls Hike Site 6 clip with Kijabe Adventures.</video:description>
+      <video:content_loc>https://kijabeadventures.com/videos/waterfalls-hike-ste6.mp4</video:content_loc>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://kijabeadventures.com/images/social/gallery-kijabe-adventures.png</video:thumbnail_loc>
+      <video:title>Njoro the Guide | Kijabe Adventures</video:title>
+      <video:description>Watch Njoro guiding hikers on the trail with Kijabe Adventures.</video:description>
+      <video:content_loc>https://kijabeadventures.com/videos/Njoro-the-guide.mp4</video:content_loc>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://kijabeadventures.com/images/social/gallery-kijabe-adventures.png</video:thumbnail_loc>
+      <video:title>Kijabe Waterfalls Trail | Kijabe Adventures</video:title>
+      <video:description>Explore the Kijabe Waterfalls Trail in this Kijabe Adventures clip.</video:description>
+      <video:content_loc>https://kijabeadventures.com/videos/kijabe-waterfalls-trail.mp4</video:content_loc>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://kijabeadventures.com/images/social/gallery-kijabe-adventures.png</video:thumbnail_loc>
+      <video:title>Waterfalls Hike Site 2 | Kijabe Adventures</video:title>
+      <video:description>Watch the Waterfalls Hike Site 2 clip with Kijabe Adventures.</video:description>
+      <video:content_loc>https://kijabeadventures.com/videos/waterfalls-hike-site2.mp4</video:content_loc>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://kijabeadventures.com/images/social/gallery-kijabe-adventures.png</video:thumbnail_loc>
+      <video:title>Waterfalls Hike Site 7 | Kijabe Adventures</video:title>
+      <video:description>Watch the Waterfalls Hike Site 7 clip with Kijabe Adventures.</video:description>
+      <video:content_loc>https://kijabeadventures.com/videos/waterfalls-hike-site7.mp4</video:content_loc>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://kijabeadventures.com/images/social/gallery-kijabe-adventures.png</video:thumbnail_loc>
+      <video:title>Kijabe River Trail 1 | Kijabe Adventures</video:title>
+      <video:description>Follow the Kijabe River Trail in this Kijabe Adventures clip.</video:description>
+      <video:content_loc>https://kijabeadventures.com/videos/kijabe-river-trail1.mp4</video:content_loc>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://kijabeadventures.com/images/social/gallery-kijabe-adventures.png</video:thumbnail_loc>
+      <video:title>Waterfalls Hike Site 5 | Kijabe Adventures</video:title>
+      <video:description>Watch the Waterfalls Hike Site 5 clip with Kijabe Adventures.</video:description>
+      <video:content_loc>https://kijabeadventures.com/videos/waterfalls-hike-site5.mp4</video:content_loc>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://kijabeadventures.com/images/social/gallery-kijabe-adventures.png</video:thumbnail_loc>
+      <video:title>Kinale Hills Waterfall | Kijabe Adventures</video:title>
+      <video:description>See the Kinale Hills Waterfall in this Kijabe Adventures clip.</video:description>
+      <video:content_loc>https://kijabeadventures.com/videos/kinale-hills-waterfall.mp4</video:content_loc>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://kijabeadventures.com/images/social/gallery-kijabe-adventures.png</video:thumbnail_loc>
+      <video:title>Paragliding at Kijabe Hills | Kijabe Adventures</video:title>
+      <video:description>Watch the Paragliding at Kijabe Hills clip from Kijabe Adventures.</video:description>
+      <video:content_loc>https://kijabeadventures.com/videos/paragliding-at-kijabe-hills.mp4</video:content_loc>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://kijabeadventures.com/images/social/gallery-kijabe-adventures.png</video:thumbnail_loc>
+      <video:title>Hiker Died Without a Guide | Kijabe Adventures</video:title>
+      <video:description>A safety-focused clip about the risks of hiking without a guide.</video:description>
+      <video:content_loc>https://kijabeadventures.com/videos/hiker-died-without-guide.mp4</video:content_loc>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://kijabeadventures.com/images/social/gallery-kijabe-adventures.png</video:thumbnail_loc>
+      <video:title>Waterfalls Hike Site 4 | Kijabe Adventures</video:title>
+      <video:description>Watch the Waterfalls Hike Site 4 clip with Kijabe Adventures.</video:description>
+      <video:content_loc>https://kijabeadventures.com/videos/waterfalls-hike-site4.mp4</video:content_loc>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://kijabeadventures.com/images/social/gallery-kijabe-adventures.png</video:thumbnail_loc>
+      <video:title>Kinale Forest Hike | Kijabe Adventures</video:title>
+      <video:description>Explore the Kinale Forest Hike in this Kijabe Adventures clip.</video:description>
+      <video:content_loc>https://kijabeadventures.com/videos/kinale-forest-hike.mp4</video:content_loc>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://kijabeadventures.com/images/social/gallery-kijabe-adventures.png</video:thumbnail_loc>
+      <video:title>Waterfalls Hike Site 3 | Kijabe Adventures</video:title>
+      <video:description>Watch the Waterfalls Hike Site 3 clip with Kijabe Adventures.</video:description>
+      <video:content_loc>https://kijabeadventures.com/videos/waterfalls-hike-site3.mp4</video:content_loc>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://kijabeadventures.com/images/social/gallery-kijabe-adventures.png</video:thumbnail_loc>
+      <video:title>Kijabe Hills River Valleys | Kijabe Adventures</video:title>
+      <video:description>See river valleys around Kijabe Hills in this Kijabe Adventures clip.</video:description>
+      <video:content_loc>https://kijabeadventures.com/videos/kijabehills-river-valley.mp4</video:content_loc>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://kijabeadventures.com/images/social/gallery-kijabe-adventures.png</video:thumbnail_loc>
+      <video:title>Kijabe Hills New Dark Tunnel | Kijabe Adventures</video:title>
+      <video:description>Watch the new dark tunnel at Kijabe Hills in this Kijabe Adventures clip.</video:description>
+      <video:content_loc>https://kijabeadventures.com/videos/kijabehills-new-darktannel.mp4</video:content_loc>
+    </video:video>
+  </url>
 </urlset>
