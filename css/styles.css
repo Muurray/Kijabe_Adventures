@@ -3954,17 +3954,9 @@ MODAL
 
 }
 /* ==========================================================
-   MOBILE HEADER — FINAL OVERRIDE
-   Paste at the very END of styles.css (it replaces the effect
-   of all earlier mobile header / staff-login / nav-toggle rules).
-
-   Layout (≤768px):
-   ┌──────────────────────────────────────┐
-   │ [logo] Kijabe Adventures  [🔒 Staff] │  ← staff login: small, top-right
-   │ Guided Hiking & Touring…       [ ☰ ] │  ← hamburger: right, under staff
-   └──────────────────────────────────────┘
-   Logo + tagline keep a right-hand gutter so they never run
-   under the two buttons.
+   MOBILE HEADER OVERRIDES
+   Layout (≤768px): logo and staff action, tagline, then the
+   Home / Explore / Hikes / Community / More icon navigation.
 ========================================================== */
 @media screen and (max-width: 768px) {
 
