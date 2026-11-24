@@ -14,22 +14,31 @@
   --bg-overlay: rgba(18, 28, 39, 0.78);
   --radius: 12px;
   --shadow: 0 4px 14px rgba(0,0,0,0.12);
-  --heading-font: 'Poppins', sans-serif;
-  --body-font: 'Open Sans', sans-serif;
+--heading-font: 'Roboto Condensed', sans-serif;
+--body-font: 'Inter', sans-serif;
 }
 
 /* Apply base styles to entire site */
-body{
-margin:0;
-font-family:var(--body-font);
-background:#f4f7f4;
-color:var(--dark);
-line-height:1.6;
+body {
+margin: 0;
+font-family: var(--body-font);
+font-size: 16px;
+background: #f4f7f4;
+color: var(--dark);
+line-height: 1.6;
 }
-h1, h2, h3, h4, h5 {
+
+h1, h2, h3, h4, h5, h6 {
   font-family: var(--heading-font);
+letter-spacing: -0.3px;
   color: var(--heading-color);
   margin-top: 0;
+}
+
+button,
+.primary-nav,
+.nav-toggle {
+font-family: var(--heading-font);
 }
 a {
   color: var(--primary);
@@ -119,7 +128,7 @@ body > header {
 .logo {
     display: flex;
     align-items: center;
-    font-family: Georgia, serif;
+    font-family: var(--heading-font);
     font-size: 1.8rem;
     font-weight: bold;
     grid-area: logo;
@@ -4443,11 +4452,7 @@ MODAL
       font-size: 2.2rem !important;
     }
   }
-/* ===== Packages section — drop-in stylesheet =====
-   Add to <head>:
-   <link rel="preconnect" href="https://fonts.googleapis.com">
-   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
-*/
+/* ===== Packages section — drop-in stylesheet ===== */
 .pk {
   --pk-pine: #1f3a2e;
   --pk-moss: #4d6b3f;
@@ -4459,7 +4464,7 @@ MODAL
   --pk-muted: #5b655e;
   --pk-line: #d9dccf;
   --pk-wa: #1f8f4e;
-  font-family: "Figtree", system-ui, sans-serif;
+  font-family: var(--body-font);
   color: var(--pk-ink);
   background: var(--pk-paper);
   padding: clamp(2.5rem, 6vw, 5rem) clamp(1rem, 4vw, 2rem);
@@ -4468,7 +4473,7 @@ MODAL
 .pk-inner { max-width: 1120px; margin: 0 auto; }
 
 /* Headings */
-.pk h2, .pk h3 { font-family: "Bricolage Grotesque", system-ui, sans-serif; line-height: 1.15; margin: 0; }
+.pk h2, .pk h3 { font-family: var(--heading-font); line-height: 1.15; margin: 0; }
 /* Intro works with or without a <header class="pk-intro"> wrapper */
 .pk-intro, .pk-inner > h2, .pk-inner > h2 + p { max-width: 60ch; }
 .pk-intro { margin-bottom: 2.5rem; }
@@ -4499,8 +4504,8 @@ MODAL
 }
 .pk-card h3 { font-size: 1.35rem; color: var(--pk-pine); }
 .pk-card p { margin: 0; line-height: 1.55; color: var(--pk-muted); }
-.pk-price { font-family: "Bricolage Grotesque", sans-serif; font-size: 1.9rem; font-weight: 700; color: var(--pk-ink); }
-.pk-price small { font-family: "Figtree", sans-serif; font-size: .85rem; font-weight: 500; color: var(--pk-muted); margin-right: .3rem; }
+.pk-price { font-family: var(--heading-font); font-size: 1.9rem; font-weight: 700; color: var(--pk-ink); }
+.pk-price small { font-family: var(--body-font); font-size: .85rem; font-weight: 500; color: var(--pk-muted); margin-right: .3rem; }
 .pk-for { font-size: .9rem; padding-top: .6rem; margin-top: .2rem; border-top: 1px dashed var(--pk-line); }
 .pk-for strong { color: var(--pk-ink); font-weight: 600; }
 .pk-card .pk-btn { margin-top: auto; align-self: flex-start; }
@@ -4533,7 +4538,7 @@ MODAL
 .pk-ico { width: 3rem; height: 3rem; border-radius: 50%; background: var(--pk-lichen); color: var(--pk-moss);
   display: grid; place-items: center; font-size: 1.15rem; }
 .pk-trail:hover .pk-ico { background: #fff; }
-.pk-trail h4 { margin: 0 0 .2rem; font-family: "Bricolage Grotesque", sans-serif; font-size: 1.1rem; color: var(--pk-pine); }
+.pk-trail h4 { margin: 0 0 .2rem; font-family: var(--heading-font); font-size: 1.1rem; color: var(--pk-pine); }
 .pk-trail p { margin: 0; color: var(--pk-muted); font-size: .93rem; line-height: 1.5; }
 .pk-trail .pk-tag { display: inline-block; margin-top: .35rem; font-size: .82rem; color: var(--pk-moss); font-weight: 600; }
 .pk-trail .pk-amt { text-align: right; font-weight: 700; font-size: 1.05rem; line-height: 1.2; }

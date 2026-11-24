@@ -21,8 +21,8 @@
   --muted:         #6f7581;
   --shadow:        0 20px 45px rgba(0, 0, 0, 0.08);
   --radius:        22px;
-  --heading-font:  'Poppins', sans-serif;
-  --body-font:     'Open Sans', sans-serif;
+  --heading-font:  'Roboto Condensed', sans-serif;
+  --body-font:     'Inter', sans-serif;
 }
 
 /* =========================
