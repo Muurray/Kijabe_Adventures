@@ -8,6 +8,143 @@ document.addEventListener("DOMContentLoaded", () => {
     const isBlogPage = window.location.pathname.includes("/blogs/");
     const siteHeader = document.querySelector("body > header");
 
+    if (siteHeader && !siteHeader.querySelector(".mobile-icon-nav")) {
+        const navItems = [
+            { label: "Home", icon: "fa-home", href: "/" },
+            {
+                label: "Explore",
+                icon: "fa-compass",
+                links: [
+                    { label: "Gallery", href: "/gallery.html" },
+                    { label: "Hiking Blog", href: "/blogs/blog.html" },
+                    { label: "About Us", href: "/about.html" }
+                ]
+            },
+            {
+                label: "Hikes",
+                icon: "fa-hiking",
+                links: [
+                    { label: "Upcoming Hikes", href: "/upcoming-hiking-events.html" },
+                    { label: "Private Hikes", href: "/private-group-hikes.html" }
+                ]
+            },
+            {
+                label: "Community",
+                icon: "fa-users",
+                links: [
+                    { label: "Community", href: "/community.html" },
+                    { label: "Partnerships", href: "/Partnership.html" }
+                ]
+            },
+            {
+                label: "More",
+                icon: "fa-ellipsis-h",
+                links: [
+                    { label: "Contact", href: "/contact.html" },
+                    { label: "Safety", href: "/safety.html" },
+                    { label: "Guide Application", href: "/guide-application.html" },
+                    { label: "Privacy Policy", href: "/privacy.html" },
+                    { label: "Terms of Use", href: "/terms.html" }
+                ]
+            }
+        ];
+        const mobileNav = document.createElement("nav");
+        mobileNav.className = "mobile-icon-nav";
+        mobileNav.setAttribute("aria-label", "Mobile navigation");
+
+        const normalizedPath = window.location.pathname.replace(/\/+$/, "") || "/";
+        const closeMobileMenus = () => {
+            mobileNav.querySelectorAll(".mobile-icon-toggle").forEach(toggle => {
+                toggle.setAttribute("aria-expanded", "false");
+                const panel = document.getElementById(toggle.getAttribute("aria-controls"));
+                if (panel) panel.hidden = true;
+                toggle.closest(".mobile-icon-group").classList.remove("open");
+            });
+        };
+
+        navItems.forEach((item, index) => {
+            if (item.href) {
+                const link = document.createElement("a");
+                link.className = "mobile-icon-link";
+                link.href = item.href;
+                link.innerHTML = `<i class="fas ${item.icon}" aria-hidden="true"></i><span>${item.label}</span>`;
+                if (normalizedPath === item.href || (item.href === "/" && normalizedPath === "/index.html")) {
+                    link.setAttribute("aria-current", "page");
+                }
+                mobileNav.appendChild(link);
+                return;
+            }
+
+            const group = document.createElement("div");
+            group.className = "mobile-icon-group";
+
+            const toggle = document.createElement("button");
+            toggle.type = "button";
+            toggle.className = "mobile-icon-toggle";
+            toggle.setAttribute("aria-expanded", "false");
+            toggle.setAttribute("aria-controls", `mobile-menu-${index}`);
+            toggle.innerHTML = `<i class="fas ${item.icon}" aria-hidden="true"></i><span>${item.label}</span><i class="fas fa-chevron-down mobile-icon-chevron" aria-hidden="true"></i>`;
+
+            const panel = document.createElement("div");
+            panel.className = "mobile-icon-dropdown";
+            panel.id = `mobile-menu-${index}`;
+            panel.hidden = true;
+            item.links.forEach(linkItem => {
+                const link = document.createElement("a");
+                link.href = linkItem.href;
+                link.textContent = linkItem.label;
+                if (normalizedPath === linkItem.href) {
+                    link.setAttribute("aria-current", "page");
+                }
+                panel.appendChild(link);
+            });
+
+            toggle.addEventListener("click", () => {
+                const shouldOpen = toggle.getAttribute("aria-expanded") !== "true";
+                closeMobileMenus();
+                if (shouldOpen) {
+                    toggle.setAttribute("aria-expanded", "true");
+                    panel.hidden = false;
+                    group.classList.add("open");
+                }
+            });
+
+            panel.querySelectorAll("a").forEach(link => {
+                link.addEventListener("click", closeMobileMenus);
+            });
+
+            group.append(toggle, panel);
+            mobileNav.appendChild(group);
+        });
+
+        const navInsertionPoint =
+            siteHeader.querySelector(".nav-toggle") ||
+            siteHeader.querySelector("#primary-nav");
+        if (navInsertionPoint) {
+            siteHeader.insertBefore(mobileNav, navInsertionPoint);
+        } else {
+            siteHeader.appendChild(mobileNav);
+        }
+
+        document.addEventListener("click", event => {
+            if (!mobileNav.contains(event.target)) closeMobileMenus();
+        });
+
+        document.addEventListener("keydown", event => {
+            if (event.key === "Escape") {
+                const openToggle = mobileNav.querySelector('.mobile-icon-toggle[aria-expanded="true"]');
+                if (openToggle) {
+                    closeMobileMenus();
+                    openToggle.focus();
+                }
+            }
+        });
+
+        window.addEventListener("resize", () => {
+            if (window.innerWidth > 768) closeMobileMenus();
+        }, { passive: true });
+    }
+
     const syncMobileHeaderOffset = () => {
         if (!isBlogPage || !siteHeader || window.innerWidth > 768) return;
 
