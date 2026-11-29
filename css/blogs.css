@@ -1888,9 +1888,11 @@ figcaption {
     float: none;
     width: 100%;
     max-width: none;
+    max-height: 240px;
     margin: 0 0 20px;
     position: static;
     top: auto;
+    overflow-y: auto;
   }
 
   .blog-post-layout > .blog-content {
