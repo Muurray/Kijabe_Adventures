@@ -1012,10 +1012,11 @@ footer {
     outline-offset: 3px;
 }
 
-@media (max-width: 480px) {
+@media (max-width: 768px) {
     .whatsapp-float {
         right: 14px;
-        bottom: 15px;
+        bottom: 82px;
+        z-index: 10000;
     }
 }
 
@@ -4618,4 +4619,164 @@ MODAL
 .text-link:hover {
     color: #1b5e20;
     text-decoration-thickness: 2px;
+}
+
+.upcoming-hike-notification {
+    position: fixed;
+    right: 20px;
+    bottom: 73px;
+    z-index: 10001;
+    width: 360px;
+    max-width: calc(100vw - 28px);
+    padding: 14px;
+    border: 1px solid #d5e5d9;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+    color: #1d2a27;
+}
+
+.upcoming-hike-notification .next-hike-badge,
+.upcoming-hike-notification .next-hike-badge.open,
+.upcoming-hike-notification .next-hike-badge.almost-full,
+.upcoming-hike-notification .next-hike-badge:hover {
+    position: static;
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0 28px 0 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    color: inherit;
+    font: inherit;
+    line-height: 1.4;
+    text-align: left;
+    text-decoration: none;
+    transform: none;
+    transition: none;
+}
+
+.upcoming-hike-notification .next-hike-badge:hover {
+    opacity: 1;
+}
+
+.upcoming-hike-dismiss {
+    position: absolute;
+    top: 7px;
+    right: 7px;
+    display: flex;
+    width: 28px;
+    height: 28px;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #eef4ef;
+    color: #284936;
+    cursor: pointer;
+    font-size: 22px;
+    line-height: 1;
+}
+
+.upcoming-hike-dismiss:hover {
+    background: #dcebe0;
+}
+
+.upcoming-hike-dismiss:focus-visible {
+    outline: 3px solid #21834e;
+    outline-offset: 2px;
+}
+
+.upcoming-hike-topline {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.upcoming-hike-title {
+    color: #183d2b;
+    font-size: 0.98rem;
+    font-weight: 800;
+}
+
+.upcoming-hike-status {
+    flex: 0 0 auto;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: #e8f4eb;
+    color: #1d6b3b;
+    font-size: 0.72rem;
+    font-weight: 800;
+}
+
+.upcoming-hike-notification.almost-full .upcoming-hike-status {
+    background: #fde9e7;
+    color: #a52c25;
+}
+
+.upcoming-hike-date {
+    display: block;
+    margin-top: 5px;
+    color: #59685e;
+    font-size: 0.82rem;
+}
+
+.upcoming-hike-countdown-label {
+    display: block;
+    margin: 12px 0 6px;
+    color: #64756a;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+}
+
+.upcoming-hike-timer {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 7px;
+}
+
+.upcoming-hike-time {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    align-items: center;
+    padding: 7px 4px;
+    border-radius: 8px;
+    background: #f2f7f3;
+}
+
+.upcoming-hike-time strong {
+    color: #184a30;
+    font-size: 1.15rem;
+    line-height: 1.1;
+}
+
+.upcoming-hike-time small {
+    margin-top: 2px;
+    color: #64756a;
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.upcoming-hike-cta {
+    display: block;
+    margin-top: 10px;
+    color: #176b45;
+    font-size: 0.78rem;
+    font-weight: 800;
+}
+
+@media (max-width: 768px) {
+    .upcoming-hike-notification {
+        right: 14px;
+        bottom: calc(82px + 45px + 8px);
+        z-index: 10001;
+    }
 }

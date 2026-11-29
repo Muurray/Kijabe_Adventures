@@ -1326,13 +1326,10 @@ html {
 }
 
 @media (max-width: 768px) {
-  .private-hikes-page header .next-hike-badge {
-    display: inline-block;
-    position: fixed;
+  .private-hikes-page .upcoming-hike-notification {
     right: 14px;
     bottom: calc(82px + 45px + 8px);
-    z-index: 1000;
-    margin: 0;
+    z-index: 10001;
   }
 
   .private-hikes-page .whatsapp-float {

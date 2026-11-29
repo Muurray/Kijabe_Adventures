@@ -1427,13 +1427,10 @@ grid-column:2;
     color: #1d2a27;
   }
 
-  header .next-hike-badge {
-    display: inline-block;
-    position: fixed;
+  .upcoming-hike-notification {
     right: 14px;
     bottom: calc(82px + 45px + 8px);
-    z-index: 1000;
-    margin: 0;
+    z-index: 10001;
   }
 
   .whatsapp-float {
