@@ -1942,3 +1942,14 @@
   }
 
 }
+.text-link {
+    color: lch(31.73% 129.13 306.12);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.text-link:hover {
+    color: #1b5e20;
+    text-decoration-thickness: 2px;
+}

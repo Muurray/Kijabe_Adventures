@@ -975,15 +975,48 @@ footer {
 ========================= */
 .whatsapp-float {
     position: fixed;
-    bottom: 25px;
-    right: 25px;
-    background: #25d366;
-    color: white;
-    font-size: 2rem;
-    padding: 15px 18px;
-    border-radius: 50%;
-    box-shadow: var(--shadow);
+    right: 18px;
+    bottom: 20px;
     z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 11px 16px;
+    background: #20c767;
+    color: #fff;
+    border-radius: 30px;
+    text-decoration: none;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.whatsapp-float i {
+    font-size: 23px;
+}
+
+.whatsapp-float::after {
+    content: "Chat with us";
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.whatsapp-float:hover {
+    background: #159e50;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.whatsapp-float:focus-visible {
+    outline: 3px solid #1f4d36;
+    outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+    .whatsapp-float {
+        right: 14px;
+        bottom: 15px;
+    }
 }
 
 /* =========================
@@ -4574,3 +4607,15 @@ MODAL
   .pk-trail .pk-btn { grid-column: 2; justify-self: start; }
 }
 @media (prefers-reduced-motion: reduce) { .pk * { transition: none !important; } }
+
+.text-link {
+    color: lch(31.73% 129.13 306.12);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.text-link:hover {
+    color: #1b5e20;
+    text-decoration-thickness: 2px;
+}

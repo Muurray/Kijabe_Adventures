@@ -1327,7 +1327,18 @@ html {
 
 @media (max-width: 768px) {
   .private-hikes-page header .next-hike-badge {
-    display: none;
+    display: inline-block;
+    position: fixed;
+    right: 14px;
+    bottom: calc(82px + 45px + 8px);
+    z-index: 1000;
+    margin: 0;
+  }
+
+  .private-hikes-page .whatsapp-float {
+    right: 14px;
+    bottom: 82px;
+    z-index: 10000;
   }
 }
 
@@ -1695,4 +1706,16 @@ html {
     margin: 25px 0;
     padding-top: 20px;
   }
+}
+
+.text-link {
+    color: lch(31.73% 129.13 306.12);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.text-link:hover {
+    color: #1b5e20;
+    text-decoration-thickness: 2px;
 }

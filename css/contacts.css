@@ -1413,54 +1413,6 @@
 
 
 /* ==========================================================
-   WHATSAPP FLOAT
-========================================================== */
-
-.whatsapp-float {
-
-  position: fixed;
-
-  right: 20px;
-
-  bottom: 25px;
-
-  z-index: 1000;
-
-  width: 56px;
-
-  height: 56px;
-
-  display: flex;
-
-  align-items: center;
-
-  justify-content: center;
-
-  border-radius: 50%;
-
-  background: var(--contact-whatsapp);
-
-  color: white;
-
-  box-shadow:
-    0 8px 25px rgba(0,0,0,0.2);
-
-  font-size: 1.7rem;
-
-  transition:
-    transform 0.2s ease;
-
-}
-
-
-.whatsapp-float:hover {
-
-  transform: scale(1.08);
-
-}
-
-
-/* ==========================================================
    MOBILE STICKY BOOKING BAR
 ========================================================== */
 
@@ -1722,13 +1674,7 @@
 
   .whatsapp-float {
 
-    right: 15px;
-
     bottom: 80px;
-
-    width: 52px;
-
-    height: 52px;
 
   }
 
@@ -1968,4 +1914,16 @@
 
   margin: 0;
 
+}
+
+.text-link {
+    color: lch(31.73% 129.13 306.12);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.text-link:hover {
+    color: #1b5e20;
+    text-decoration-thickness: 2px;
 }
