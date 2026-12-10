@@ -348,6 +348,7 @@ corporate teams and experienced hikers.
       >
         <i class="fas fa-share-alt" aria-hidden="true"></i>
       </button>
+      
 
     </div>
 
@@ -731,31 +732,98 @@ corporate teams and experienced hikers.
 
   <div class="event-booking-card">
 
-    <h2 id="booking-title">🎟️ Café Ubuntu Hike &amp; Dine Calculator</h2>
+    <h2 id="booking-title">🎟️ Upcoming Hiking Booking Calculator</h2>
 
     <p class="subtitle">
-      Pick your package, add your group and transport, then book for our next hike.
+      Café Ubuntu packages are featured first. Prefer a standard scheduled hike without a meal package? Choose the standard calculator below.
     </p>
 
-    <fieldset class="u-packs">
-      <legend>Choose your package (per person)</legend>
+    <fieldset class="booking-experience">
+      <legend>Choose your booking option</legend>
       <label>
-        <input type="radio" name="eventPackage" data-name="Breakfast + Hike" data-price="2800" checked>
-        <span>Breakfast + Hike<small>Water included</small></span>
-        <b>KES 2,800</b>
+        <input type="radio" name="bookingExperience" value="ubuntu" checked>
+        <span><strong>Café Ubuntu Hiking Package</strong><small>Guided hike with your choice of meal</small></span>
       </label>
       <label>
-        <input type="radio" name="eventPackage" data-name="Lunch + Hike" data-price="3400">
-        <span>Lunch + Hike<small>Guided hike and lunch</small></span>
-        <b>KES 3,400</b>
-      </label>
-      <label>
-        <input type="radio" name="eventPackage" data-name="Full Package" data-price="4200">
-        <span>Full Package<small>Breakfast, hike + lunch</small></span>
-        <b>KES 4,200</b>
+        <input type="radio" name="bookingExperience" value="standard">
+        <span><strong>Standard Group Hike</strong><small>Scheduled hike without a Café Ubuntu meal package</small></span>
       </label>
     </fieldset>
 
+    <div class="ubuntu-package-panel" id="ubuntuBookingCalculator">
+      <h3>Café Ubuntu Hiking Packages</h3>
+      <p>Choose your trail and meal. Kijabe Adventures guides the hike and Café Ubuntu provides your meal.</p>
+      <form id="ubuntuForm">
+        <fieldset class="u-packs">
+          <legend>Your package (per person)</legend>
+          <label>
+            <input type="radio" name="package" value="2800" data-name="Breakfast + Hike" required>
+            <span>Breakfast + Hike<small>Breakfast, guided hike and water</small></span>
+            <b>KES 2,800</b>
+          </label>
+          <label>
+            <input type="radio" name="package" value="3400" data-name="Lunch + Hike">
+            <span>Lunch + Hike<small>Guided hike and lunch</small></span>
+            <b>KES 3,400</b>
+          </label>
+          <label>
+            <input type="radio" name="package" value="4200" data-name="Full Package">
+            <span>Full Package<small>Breakfast, guided hike and lunch</small></span>
+            <b>KES 4,200</b>
+          </label>
+        </fieldset>
+        <div class="ubuntu-form-grid">
+          <label>Destination
+            <select name="area" required>
+              <option value="">Select destination</option>
+              <option value="Kijabe Hills">Kijabe Hills</option>
+              <option value="Mount Longonot">Mount Longonot</option>
+              <option value="other">Another destination in Kenya</option>
+            </select>
+          </label>
+          <label id="uOtherWrap" hidden>Which destination?
+            <input name="other" autocomplete="off">
+          </label>
+          <label>Preferred date
+            <input type="date" name="date" required>
+          </label>
+          <label>Meal preference or dietary requirements
+            <input name="meal" placeholder="Café Ubuntu will confirm available menu choices">
+          </label>
+          <label>Transport
+            <select name="transport" required>
+              <option value="">Select transport</option>
+              <option value="Own transport">Own transport</option>
+              <option value="Please quote transport">Please quote transport</option>
+            </select>
+          </label>
+          <label>Adults
+            <input type="number" name="adults" min="0" step="1" value="1" inputmode="numeric">
+          </label>
+          <label>Children
+            <input type="number" name="children" min="0" step="1" value="0" inputmode="numeric">
+          </label>
+          <label>Your name
+            <input name="name" autocomplete="name" required>
+          </label>
+          <label>Phone number
+            <input type="tel" name="phone" autocomplete="tel" required>
+          </label>
+        </div>
+        <div class="u-total" aria-live="polite">
+          <p>Package subtotal <strong id="uTotal">KES 0</strong></p>
+          <p>30% booking deposit <strong id="uDeposit">KES 0</strong></p>
+          <p>Remaining balance <strong id="uBalance">KES 0</strong></p>
+        </div>
+        <p id="uError" class="u-wide" role="alert"></p>
+        <p class="u-wide">Pay the booking deposit via M-Pesa: Lipa na M-Pesa → Buy Goods, Till Number <strong>5440810</strong>. Transport, entrance fees and other extra charges are quoted separately on WhatsApp. Café Ubuntu, Maai Mahiu: <a href="tel:+254715022162">0715 022 162</a></p>
+        <button type="submit" class="cta-button primary u-wide">Request booking on WhatsApp</button>
+      </form>
+    </div>
+
+    <div id="standardBookingCalculator" hidden>
+    <h3>Standard Group Hike Calculator</h3>
+    <p class="standard-calculator-note">Calculate your scheduled group hike booking without a Café Ubuntu meal package.</p>
     <div class="form-grid">
       <!-- NAME -->
       <div class="form-group">
@@ -881,7 +949,7 @@ corporate teams and experienced hikers.
     </div>
       <!-- BUTTON -->
   <p class="live-note">
-  💡 Select your package, residency, hiker type and transport to calculate your total.
+  💡 Select your residency, hiker type and transport to calculate your total.
 </p>
 
     <!-- RESULTS -->
@@ -921,6 +989,8 @@ corporate teams and experienced hikers.
         Confirm Booking via WhatsApp
       </a>
 
+    </div>
+    </div>
   </div>
 
 </section>
