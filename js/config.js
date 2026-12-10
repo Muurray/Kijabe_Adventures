@@ -70,9 +70,9 @@ const SITE_CONFIG = {
         }
     ),
 
-    eventPrice: 1083,
+    eventPrice: 2800,
 
-    meetingPoint: "Maai Mahiu Town or AIC Kijabe Hospital Entrance",
+    meetingPoint: "Café Ubuntu or AIC Kijabe Hospital Entrance",
 
     destination: "Kijabe Hills",
 

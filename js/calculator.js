@@ -88,6 +88,9 @@ function initBookingCalculator(config) {
   const groupInputs = Object.fromEntries(
     Object.entries(config.categories).map(([key, selector]) => [key, document.querySelector(selector)])
   );
+  const packageInputs = config.packageInputs
+    ? [...document.querySelectorAll(config.packageInputs)]
+    : [];
   const transport = document.querySelector(config.transport);
   const transportMode = config.transportMode ? document.querySelector(config.transportMode) : null;
   const sharedPickup = config.sharedPickup ? document.querySelector(config.sharedPickup) : null;
@@ -326,6 +329,8 @@ function initBookingCalculator(config) {
     const validPhone = /^(?:(?:\+?254)|0)?[17]\d{8}$/.test(customerPhone.replace(/[\s()-]/g, ""));
     const selectedResidency = residency?.value || "";
     const selectedType = hikerType?.value || "";
+    const selectedPackage = packageInputs.find(input => input.checked) || null;
+    const selectedPackageName = selectedPackage?.dataset.name || "";
     const selectedDestination = destination?.value || config.destination || "";
     const hikers = totalHikers();
     const transportType = transport?.value || "";
@@ -344,7 +349,8 @@ function initBookingCalculator(config) {
     const isValidDate = date || config.preferredDate
       ? Boolean(selectedDate && (!date?.min || selectedDate >= date.min))
       : true;
-    const canEstimate = hikers > 0 && selectedResidency && selectedType && hasTransportSelection;
+    const canEstimate = hikers > 0 && selectedResidency && selectedType &&
+      hasTransportSelection && (!packageInputs.length || selectedPackage);
     const canConfirm = Boolean(canEstimate && customerName && validPhone && isValidDate && selectedDestination);
 
     if (!canEstimate) {
@@ -376,7 +382,9 @@ function initBookingCalculator(config) {
     const counts = getCounts();
     const pricing = Object.fromEntries(
       Object.entries(priceMap).map(([key, [type, category, label]]) => {
-        const price = config.prices?.[category]?.[type] ?? PricingEngine.getPrice(type, category);
+        const price = selectedPackage
+          ? Number(selectedPackage.dataset.price)
+          : config.prices?.[category]?.[type] ?? PricingEngine.getPrice(type, category);
         return [key, {
           count: counts[key],
           price,
@@ -443,7 +451,9 @@ function initBookingCalculator(config) {
 
     currentBooking = {
       bookingType: config.bookingType || "Private Group Hike",
-      activity: config.bookingActivity || selectedDestination,
+      activity: selectedPackageName
+        ? `${config.bookingActivity || selectedDestination} - ${selectedPackageName}`
+        : config.bookingActivity || selectedDestination,
       preferredDate: selectedDate,
       participants: hikers,
       customerName,
@@ -457,6 +467,9 @@ function initBookingCalculator(config) {
     };
 
     let message = `Hello Kijabe Adventures 👋🏾\n\nMy name is ${customerName}.\nPhone: ${customerPhone}\nDestination: ${selectedDestination}\n📅 Date: ${selectedDate}\n\n👥 Total Hikers: ${hikers}\n\n👤 GROUP BREAKDOWN`;
+    if (selectedPackageName) {
+      message += `\n🍽️ Café Ubuntu package: ${selectedPackageName}`;
+    }
 
     Object.values(pricing).forEach(item => {
       if (item.count > 0) {
@@ -480,7 +493,9 @@ function initBookingCalculator(config) {
         }
       }
     } else {
-      message += `\n\n🥾 Hiking Cost: KES ${hikingTotal.toLocaleString()}`;
+      message += selectedPackageName
+        ? `\n\n🥾 Package Cost: KES ${hikingTotal.toLocaleString()}`
+        : `\n\n🥾 Hiking Cost: KES ${hikingTotal.toLocaleString()}`;
     }
     message += `\n\n🚐 Transport: ${transportMessage}\n`;
 
@@ -570,6 +585,7 @@ function initBookingCalculator(config) {
   meetingPoint?.addEventListener("change", update);
   parking?.addEventListener("change", update);
   date?.addEventListener("change", update);
+  packageInputs.forEach(input => input.addEventListener("change", update));
 
   updateGroupAndTransportState();
   updateTransportOptions();
@@ -640,6 +656,7 @@ document.addEventListener("DOMContentLoaded", () => {
     name: "#eventName",
     phone: "#eventPhone",
     preferredDate: new Date(SITE_CONFIG.eventDate).toISOString().slice(0, 10),
+    packageInputs: 'input[name="eventPackage"]',
     bookingType: "Upcoming Group Hike",
     bookingActivity: SITE_CONFIG.eventTitle,
     destination: SITE_CONFIG.destination,

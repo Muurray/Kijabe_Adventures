@@ -4780,8 +4780,3 @@ MODAL
         z-index: 10001;
     }
 }
-h1, h2, h3, h4, h5, h6 {
-  color: var(--dark); /* or a dark green like #1f4d36 */
-}
-/* Keep white headings ONLY inside dark sections */
-.booking-steps h2, .featured-trails h2, .faq h2 { color: white; }

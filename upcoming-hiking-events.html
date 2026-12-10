@@ -63,6 +63,7 @@ content="https://kijabeadventures.com/images/upcoming_hiking-event.png">
   ============================ -->
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/upcoming-hiking-events.css">
+  <link rel="stylesheet" href="css/ubuntu-packages.css">
   <link rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
@@ -262,9 +263,8 @@ corporate teams and experienced hikers.
 
   </div>
 </section>
-
 <!-- =========================================================
-     FEATURED HIKE — Compact Event Banner
+     FEATURED HIKE — Compact Event Banner with Integrated Sharing
 ========================================================= -->
 
 <section
@@ -273,6 +273,9 @@ corporate teams and experienced hikers.
   aria-labelledby="featured-event-title"
 >
 
+  <!-- =======================================================
+       MAIN BANNER
+  ======================================================== -->
   <div class="featured-hike-banner">
 
     <!-- Event Image -->
@@ -290,69 +293,32 @@ corporate teams and experienced hikers.
 
     <!-- Event Information -->
     <div class="featured-hike-main">
-
       <div class="featured-hike-toprow">
-
-        <span class="featured-hike-badge">
-          🔥 Limited Slots
+        <span class="featured-hike-badge">KIJABE ADVENTURES × CAFÉ UBUNTU</span>
+        <span class="featured-hike-countdown" id="featuredCountdown" aria-live="polite">
+          ⏳ <span id="days">--</span>d <span id="hours">--</span>h
+          <span id="minutes">--</span>m <span id="seconds">--</span>s
         </span>
-
-        <span
-          class="featured-hike-countdown"
-          id="featuredCountdown"
-          aria-live="polite"
-          aria-label="Time remaining until the Kijabe Hills Scenic Group Hike"
-        >
-          ⏳
-          <span id="days">--</span>d
-          <span id="hours">--</span>h
-          <span id="minutes">--</span>m
-          <span id="seconds">--</span>s
-        </span>
-
       </div>
-
-      <h2 id="featured-event-title">
-        🌄 Kijabe Hills Group Hike
-      </h2>
-
+      <h2 id="featured-event-title">Hike. Dine. Unwind.</h2>
+      <p>Guided hikes. Great food. Good company.</p>
       <p class="featured-hike-meta">
-
-        <span id="featuredEventDate">
-          📅 Coming soon
-        </span>
-
-        <span class="dot" aria-hidden="true">•</span>
-
-        <span>
-          📍 Kijabe Hills, Kenya
-        </span>
-
-        <span class="dot" aria-hidden="true">•</span>
-
-        <a
-          href="#event-map"
-          class="map-link"
-          aria-label="View the Kijabe Hills hiking route"
-        >
-          🗺️ Route
-        </a>
-
-        <span class="dot" aria-hidden="true">•</span>
-
-        <a
-          href="#whats-included"
-          class="included-link"
-        >
-          🎒 What's included
-        </a>
-
+        <span id="featuredEventDate">📅 Coming soon</span> • 📍 Kijabe Hills •
+        <a href="#event-map">📍 Meeting points</a> •
+        <a href="#whats-included">🎒 What's included</a>
       </p>
-
-      <p class="featured-hike-description">
-        Experience breathtaking Great Rift Valley views, scenic trails
-        and a memorable guided hiking adventure with Kijabe Adventures.
+      <h3>Our packages</h3>
+      <ul class="u-menu">
+        <li><strong>Breakfast + Hike: KES 2,800</strong> (water included)</li>
+        <li><strong>Lunch + Hike: KES 3,400</strong></li>
+        <li><strong>Full Package: KES 4,200</strong> (breakfast, hike + lunch)</li>
+      </ul>
+      <p>The adventure doesn't end at the summit. Stay on for happy hour at Café Ubuntu.</p>
+      <p>
+        Kijabe Adventures: <a href="tel:+254743980340">+254 743 980 340</a><br>
+        Café Ubuntu: <a href="tel:+254715022162">0715 022 162</a>
       </p>
+      <p><strong>Big love ❤️</strong></p>
 
     </div>
 
@@ -361,14 +327,14 @@ corporate teams and experienced hikers.
     <div class="featured-hike-cta">
 
       <div class="featured-hike-price" aria-label="Price per person">
-        <strong>KES 2,000</strong>
+        <strong>Packages from KES 2,800</strong>
         <span>per person</span>
       </div>
 
       <a
         href="#event-booking"
         class="cta-button primary"
-        aria-label="Book the Kijabe Hills Scenic Group Hike"
+        aria-label="Book the next Café Ubuntu hike"
       >
         🎟️ Book Now
       </a>
@@ -377,7 +343,7 @@ corporate teams and experienced hikers.
         id="shareBtn"
         class="icon-btn"
         type="button"
-        aria-label="Share the Kijabe Hills Scenic Group Hike"
+        aria-label="Share the next Café Ubuntu hike"
         title="Share this hike"
       >
         <i class="fas fa-share-alt" aria-hidden="true"></i>
@@ -389,13 +355,9 @@ corporate teams and experienced hikers.
 
 
   <!-- =======================================================
-       SOCIAL SHARING
+       SOCIAL SHARING (integrated into same section)
   ======================================================== -->
-
-  <section
-    class="share-widget"
-    aria-labelledby="share-title"
-  >
+  <div class="share-widget" aria-labelledby="share-title">
 
     <div class="share-widget-heading">
 
@@ -503,11 +465,9 @@ corporate teams and experienced hikers.
       aria-live="polite"
     ></p>
 
-  </section>
+  </div>
 
 </section>
-
-
 <script>
       document.addEventListener("DOMContentLoaded", () => {
         try {
@@ -584,7 +544,7 @@ corporate teams and experienced hikers.
                 <div>
                     <i class="fas fa-coins"></i>
                     <span>Price</span>
-                    <strong>KES 2,000</strong>
+                    <strong>Packages from KES 2,800</strong>
                 </div>
 
                 <div>
@@ -771,15 +731,32 @@ corporate teams and experienced hikers.
 
   <div class="event-booking-card">
 
-    <h2 id="booking-title">🎟️ Event Booking Calculator</h2>
+    <h2 id="booking-title">🎟️ Café Ubuntu Hike &amp; Dine Calculator</h2>
 
     <p class="subtitle">
-      Instantly calculate your hiking event booking fees, Make a deposit via M-Pesa
-      and secure your slot.
+      Pick your package, add your group and transport, then book for our next hike.
     </p>
 
-    <div class="form-grid">
+    <fieldset class="u-packs">
+      <legend>Choose your package (per person)</legend>
+      <label>
+        <input type="radio" name="eventPackage" data-name="Breakfast + Hike" data-price="2800" checked>
+        <span>Breakfast + Hike<small>Water included</small></span>
+        <b>KES 2,800</b>
+      </label>
+      <label>
+        <input type="radio" name="eventPackage" data-name="Lunch + Hike" data-price="3400">
+        <span>Lunch + Hike<small>Guided hike and lunch</small></span>
+        <b>KES 3,400</b>
+      </label>
+      <label>
+        <input type="radio" name="eventPackage" data-name="Full Package" data-price="4200">
+        <span>Full Package<small>Breakfast, hike + lunch</small></span>
+        <b>KES 4,200</b>
+      </label>
+    </fieldset>
 
+    <div class="form-grid">
       <!-- NAME -->
       <div class="form-group">
         <label for="eventName">Your Name</label>
@@ -887,7 +864,7 @@ corporate teams and experienced hikers.
           <label for="eventMeetingPoint">Meeting Point</label>
           <select id="eventMeetingPoint">
             <option value="">Select Meeting Point</option>
-            <option value="maai-mahiu">Maai Mahiu Town</option>
+            <option value="cafe-ubuntu">Café Ubuntu</option>
             <option value="aic-kijabe-hospital">AIC Kijabe Hospital Entrance</option>
           </select>
         </div>
@@ -904,7 +881,7 @@ corporate teams and experienced hikers.
     </div>
       <!-- BUTTON -->
   <p class="live-note">
-  💡 Select your Hike Type and Residency first. The available booking options will appear based on your selections.
+  💡 Select your package, residency, hiker type and transport to calculate your total.
 </p>
 
     <!-- RESULTS -->
@@ -943,8 +920,6 @@ corporate teams and experienced hikers.
          href="#">
         Confirm Booking via WhatsApp
       </a>
-
-    </div>
 
   </div>
 
@@ -1003,23 +978,19 @@ corporate teams and experienced hikers.
 
 <section class="event-location-map" id="event-map" aria-labelledby="route-title">
   <div class="section-heading">
-    <span class="section-badge">🥾 Scenic Hiking Route</span>
-    <h2 id="route-title">Explore Kijabe Falls</h2>
+    <span class="section-badge">📍 Upcoming Hike Meeting Points</span>
+    <h2 id="route-title">Meet at Café Ubuntu or AIC Kijabe Hospital</h2>
     <p class="section-description">
-      Discover the scenic Kijabe Falls area, surrounded by the natural
-      beauty of the Kijabe landscape. Join Kijabe Adventures for a guided
-      hiking experience through the area's beautiful scenery.
-      <strong>
-        For safety reasons, the exact meeting location is shared with
-        confirmed hikers via WhatsApp after the booking fee is paid.
-      </strong>
+      Select Café Ubuntu or the AIC Kijabe Hospital Entrance as your meeting point
+      when booking. The map shows Café Ubuntu; your selected location will be
+      included in your WhatsApp booking confirmation.
     </p>
   </div>
 
   <div class="route-map">
     <iframe
-      title="Kijabe Falls on Google Maps"
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d9147.915303860458!2d36.586202099485746!3d-0.9182351015296913!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x18292b001ee2a237%3A0x3c72afd7dfbaed4a!2sKijabe%20Falls!5e1!3m2!1sen!2ske!4v1792444906100!5m2!1sen!2ske"
+      title="Café Ubuntu meeting point on Google Maps"
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d989.8854612379948!2d36.5663965000843!3d-0.9719542080452412!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x18292ad57c3f58cb%3A0x9d9cbd02fe92fb88!2sCafe%20Ubuntu!5e1!3m2!1sen!2ske!4v1796863918833!5m2!1sen!2ske"
       width="100%"
       height="450"
       style="border: 0;"
@@ -1031,19 +1002,27 @@ corporate teams and experienced hikers.
 
   <div class="route-buttons">
     <a
-      href="https://maps.app.goo.gl/eC3Ug5aD7FMozwhN6"
+      href="https://www.google.com/maps/search/?api=1&amp;query=Cafe%20Ubuntu"
       target="_blank"
       rel="noopener noreferrer"
       class="cta-button secondary">
-      🧭 View on Google Maps
+      🧭 Café Ubuntu on Google Maps
     </a>
 
     <a
-      href="https://wa.me/254743980340?text=Hello%20Kijabe%20Adventures%2C%20I%20would%20like%20to%20join%20the%20upcoming%20Kijabe%20Hills%20Hike.%20Please%20share%20the%20meeting%20location."
+      href="https://www.google.com/maps/search/?api=1&amp;query=AIC%20Kijabe%20Hospital%20Entrance"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="cta-button secondary">
+      🧭 AIC Kijabe Hospital on Google Maps
+    </a>
+
+    <a
+      href="https://wa.me/254743980340?text=Hello%20Kijabe%20Adventures%2C%20I%20would%20like%20to%20book%20the%20upcoming%20Caf%C3%A9%20Ubuntu%20hike.%20Please%20confirm%20my%20selected%20meeting%20point."
       target="_blank"
       rel="noopener noreferrer"
       class="cta-button whatsapp">
-      📍 Request Meeting Location
+      📍 Ask about meeting points
     </a>
   </div>
 </section>
