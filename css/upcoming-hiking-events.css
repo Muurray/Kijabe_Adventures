@@ -1901,55 +1901,81 @@ main > section[class]:not(.hero):not(.featured-hike) {
 
 .booking-experience {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
   margin: 0 0 24px;
   padding: 0;
   border: 0;
 }
 
 .booking-experience legend {
-  margin-bottom: 10px;
+  margin-bottom: 12px;
   font-weight: 700;
 }
 
-.booking-experience label {
+.experience-card {
+  position: relative;
   display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  padding: 14px;
-  border: 2px solid #d6e4da;
-  border-radius: 12px;
+  flex-direction: column;
+  gap: 0.4rem;
+  min-width: 0;
+  padding: 1.25rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 14px;
+  background: #fff;
   cursor: pointer;
+  transition: border-color 0.15s, box-shadow 0.15s;
 }
 
-.booking-experience label:has(input:checked) {
+.experience-card input {
+  position: absolute;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.experience-card:has(input:checked) {
   border-color: #2d6a4f;
-  background: #f1f8f2;
+  box-shadow: 0 0 0 3px rgba(45, 106, 79, 0.12);
 }
 
-.booking-experience input {
-  flex: 0 0 auto;
-  width: 1.15rem;
-  height: 1.15rem;
-  max-width: 1.15rem;
-  margin: 4px 0 0;
+.experience-card:focus-within {
+  outline: 3px solid rgba(45, 106, 79, 0.35);
+  outline-offset: 3px;
 }
 
-.booking-experience span,
-.booking-experience small {
+.experience-card .card-badge,
+.experience-card small {
   display: block;
 }
 
-.booking-experience span {
-  flex: 1;
-  min-width: 0;
+.experience-card .card-badge {
+  font-size: 0.8rem;
+  font-weight: 700;
 }
 
-.booking-experience small {
-  margin-top: 3px;
+.experience-card--ubuntu .card-badge {
+  color: #b45309;
+}
+
+.experience-card--standard .card-badge {
+  color: #2d6a4f;
+}
+
+.experience-card small {
   color: #56645c;
   font-size: 0.88rem;
+}
+
+.experience-card .card-price {
+  margin-top: auto;
+  padding-top: 0.4rem;
+  color: #1f6b3a;
+  font-weight: 700;
 }
 
 #ubuntuBookingCalculator[hidden],
@@ -1964,16 +1990,67 @@ main > section[class]:not(.hero):not(.featured-hike) {
   background: #fbfdfb;
 }
 
-.ubuntu-package-panel h3,
+.u-panel-header h3,
 #standardBookingCalculator > h3 {
   margin: 0 0 8px;
   color: #24543d;
 }
 
-.ubuntu-package-panel > p,
+.u-panel-header p,
 .standard-calculator-note {
   margin: 0 0 18px;
   color: #56645c;
+}
+
+#standardBookingCalculator .form-grid > label.form-group {
+  gap: 8px;
+  font-weight: 600;
+}
+
+.u-packs .u-pack-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.45rem;
+  min-width: 0;
+  padding: 1rem;
+}
+
+.u-packs .u-pack-card input {
+  position: absolute;
+  top: 0.85rem;
+  left: 0.85rem;
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+}
+
+.u-packs .u-pack-card .u-pack-name {
+  padding-left: 1.55rem;
+}
+
+.u-packs .u-pack-card .u-pack-desc {
+  font-size: 0.88rem;
+  line-height: 1.4;
+}
+
+.u-packs .u-pack-card .u-pack-price {
+  margin-top: auto;
+  padding-top: 0.35rem;
+}
+
+.u-packs .u-pack-card .u-pack-price small {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+
+.u-partner-note {
+  padding: 12px 14px;
+  border-left: 4px solid #2d6a4f;
+  border-radius: 6px;
+  background: #edf5ef;
 }
 
 .ubuntu-form-grid {
@@ -2036,5 +2113,96 @@ main > section[class]:not(.hero):not(.featured-hike) {
 @media (max-width: 600px) {
   .ubuntu-package-panel {
     padding: 15px;
+  }
+}
+
+.partner-tag {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.hero-badge--partner {
+  display: inline-block;
+  padding: 0.55rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 999px;
+  background: rgba(15, 54, 37, 0.75);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.hero h1 .h1-sub {
+  display: block;
+  margin-top: 0.45em;
+  font-size: 0.62em;
+  line-height: 1.2;
+}
+
+.hero-trust {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1rem;
+  margin: 1.1rem 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.hero-trust li::before {
+  content: "✔";
+  margin-right: 0.4rem;
+  color: #a7e6a3;
+  font-weight: 800;
+}
+
+.partner-strip {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0.6rem 0;
+}
+
+.partner-strip img {
+  width: auto;
+  max-width: 120px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.partner-strip span {
+  color: #2d6a4f;
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.featured-hike-main h2 small {
+  display: block;
+  margin-top: 0.25rem;
+  color: #4b5c53;
+  font-size: 0.68em;
+  font-weight: 600;
+}
+
+.featured-hike-subtitle {
+  margin: 0.45rem 0;
+}
+
+@media (max-width: 640px) {
+  .booking-experience {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-hike-badge {
+    white-space: normal;
+  }
+
+  .hero-trust {
+    justify-content: flex-start;
+  }
+
+  .partner-strip {
+    justify-content: center;
   }
 }

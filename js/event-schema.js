@@ -45,7 +45,7 @@ document.addEventListener("DOMContentLoaded", () => {
         "name": SITE_CONFIG.eventTitle,
 
         "description":
-            "Guided Kijabe Hills hiking adventure featuring scenic forest trails, waterfalls, river crossings, escarpment views and panoramic Great Rift Valley viewpoints.",
+            "Guided Kijabe Hills hike co-hosted by Kijabe Adventures and Café Ubuntu, Maai-Mahiu. Choose a Hike, Dine & Unwind meal package or a standard group hike.",
 
         "image": [
             "https://kijabeadventures.com/images/kijabe-hills.webp"
@@ -94,17 +94,19 @@ document.addEventListener("DOMContentLoaded", () => {
 
         },
 
-        "organizer": {
-
-            "@type": "Organization",
-
-            "name": "Kijabe Adventures",
-
-            "url": "https://kijabeadventures.com",
-
-            "telephone": "+254743980340"
-
-        }
+        "organizer": [
+            {
+                "@type": "Organization",
+                "name": "Kijabe Adventures",
+                "url": "https://kijabeadventures.com",
+                "telephone": "+254743980340"
+            },
+            {
+                "@type": "Organization",
+                "name": "Café Ubuntu, Maai-Mahiu",
+                "telephone": "+254715022162"
+            }
+        ]
 
     };
 
