@@ -18,7 +18,7 @@ document.addEventListener("DOMContentLoaded", () => {
     document.getElementById("longonotXBtn");
 
   const linkedinBtn =
-    document.getElementById("longonotLinkedInBtn");
+    document.getElementById("longonotLinkedinBtn");
 
   const instagramBtn =
     document.getElementById("longonotInstagramBtn");

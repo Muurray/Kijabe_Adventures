@@ -3,6 +3,43 @@
    Depends on: css/styles.css (global base)
    ============================================================= */
 
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 9999;
+  padding: 0.75rem 1rem;
+  background: #2d6a4f;
+  color: #fff;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+.next-hike-skeleton {
+  display: inline-block;
+  width: 12rem;
+  height: 1.25rem;
+  border-radius: 0.4rem;
+  background: linear-gradient(90deg, #dce5df 25%, #f2f5f3 50%, #dce5df 75%);
+  background-size: 200% 100%;
+  animation: next-hike-skeleton 1.4s ease-in-out infinite;
+}
+
+@keyframes next-hike-skeleton {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .next-hike-skeleton {
+    animation: none;
+  }
+}
+
 /* =========================
    EVENT BOOKING SECTION
    ========================= */
@@ -2133,10 +2170,10 @@ main > section[class]:not(.hero):not(.featured-hike) {
   font-weight: 700;
 }
 
-.hero h1 .h1-sub {
+.hero .h1-sub {
   display: block;
-  margin-top: 0.45em;
-  font-size: 0.62em;
+  margin: 0.45em 0 0;
+  font-size: 1.05rem;
   line-height: 1.2;
 }
 

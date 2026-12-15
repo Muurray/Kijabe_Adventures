@@ -1644,6 +1644,60 @@ section ul {
   border-radius: 10px;
 }
 
+.blog-post .destination-image {
+  margin: 24px 0;
+  text-align: center;
+}
+
+.blog-post .destination-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.blog-post .destination-image figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.blog-post .destination-image img.float-right,
+.blog-post .destination-image img.float-left {
+  width: 320px;
+  max-height: none;
+  height: auto;
+  margin-bottom: 12px;
+}
+
+.blog-post .destination-image img.float-right {
+  float: right;
+  margin-left: 25px;
+}
+
+.blog-post .destination-image img.float-left {
+  float: left;
+  margin-right: 25px;
+}
+
+@media (max-width: 640px) {
+  .blog-post img.float-right,
+  .blog-post img.float-left {
+    float: none;
+    width: 100%;
+    margin: 16px 0;
+  }
+
+  .blog-post .destination-image img.float-right,
+  .blog-post .destination-image img.float-left {
+    float: none;
+    width: 100%;
+    margin: 16px 0;
+  }
+}
+
 .blog-post::after {
   content: "";
   display: block;

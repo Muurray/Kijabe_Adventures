@@ -610,8 +610,9 @@ function initUbuntuPackageCalculator() {
   const balanceEl = form.querySelector("#uBalance");
   const errorEl = form.querySelector("#uError");
 
-  const today = new Date();
-  date.min = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
+  const tomorrow = new Date();
+  tomorrow.setDate(tomorrow.getDate() + 1);
+  date.min = `${tomorrow.getFullYear()}-${String(tomorrow.getMonth() + 1).padStart(2, "0")}-${String(tomorrow.getDate()).padStart(2, "0")}`;
 
   function update() {
     const selectedPackage = packageInputs.find(input => input.checked);
@@ -636,18 +637,18 @@ function initUbuntuPackageCalculator() {
     errorEl.textContent = "";
 
     const normalizedPhone = phone.value.trim().replace(/[\s()-]/g, "");
-    const validPhone = /^(?:(?:\+?254)|0)?[17]\d{8}$/.test(normalizedPhone);
+    const validPhone = /^(?:\+?254|0)?7\d{8}$/.test(normalizedPhone);
     phone.setCustomValidity(validPhone ? "" : "Enter a valid Kenyan phone number.");
     if (!form.reportValidity()) return;
 
-    const selectedPackage = packageInputs.find(input => input.checked);
-    const hikers = Math.max(0, Number(adults.value) || 0) + Math.max(0, Number(children.value) || 0);
-    if (!hikers) {
-      errorEl.textContent = "Enter at least one adult or child to request a booking.";
+    if (Number(adults.value) < 1) {
+      errorEl.textContent = "Enter at least one adult to request a booking.";
       adults.focus();
       return;
     }
 
+    const selectedPackage = packageInputs.find(input => input.checked);
+    const hikers = Number(adults.value) + Number(children.value);
     const destination = area.value === "other" ? otherDestination.value.trim() : area.value;
     const subtotal = Number(selectedPackage.value) * hikers;
     const deposit = Math.round(subtotal * 0.3);
