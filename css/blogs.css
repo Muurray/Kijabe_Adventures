@@ -1611,6 +1611,24 @@ section ul {
   margin: 22px 0;
 }
 
+.blog-post .table-responsive {
+  max-width: 100%;
+  margin: 22px 0;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.blog-post .table-responsive table {
+  min-width: 40rem;
+  margin: 0;
+}
+
+.blog-post table caption {
+  padding: 8px 0;
+  font-weight: 600;
+  text-align: left;
+}
+
 .blog-post th {
   background: #0b6b3a;
   color: white;
@@ -1630,11 +1648,41 @@ section ul {
   font-style: italic;
 }
 
+.blog-post .blog-tip,
+.blog-post .blog-highlight {
+  margin: 20px 0;
+  padding: 16px 20px;
+  background: var(--primary-soft);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+}
+
+.blog-post .blog-tip {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.blog-post .two-col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.blog-post .blog-tip > i {
+  margin-top: 0.25em;
+  color: var(--primary-dark);
+}
+
 .blog-post img.float-right {
   float: right;
   width: 320px;
   margin: 10px 0 20px 25px;
   border-radius: 10px;
+}
+
+.blog-post img.tree-planting-image {
+  width: 220px;
 }
 
 .blog-post img.float-left {
@@ -1683,6 +1731,10 @@ section ul {
 }
 
 @media (max-width: 640px) {
+  .blog-post .two-col {
+    grid-template-columns: 1fr;
+  }
+
   .blog-post img.float-right,
   .blog-post img.float-left {
     float: none;
