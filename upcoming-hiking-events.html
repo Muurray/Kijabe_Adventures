@@ -769,116 +769,41 @@ content="https://kijabeadventures.com/images/upcoming_hiking-event.png">
     <h2 id="booking-title">🎟️ Upcoming Hiking Booking Calculator</h2>
 
     <p class="subtitle">
-      Café Ubuntu packages are featured first. Prefer a standard scheduled hike without a meal package? Choose the standard calculator below.
+      Choose a Café Ubuntu meal package or book a standard guided hike. Transport and parking options are available for every choice.
     </p>
 
-    <fieldset class="booking-experience">
-      <legend>Choose your experience</legend>
-      <label class="experience-card experience-card--ubuntu">
-        <input type="radio" name="bookingExperience" value="ubuntu" checked>
-        <span class="card-badge">🤝 Kijabe Adventures × Café Ubuntu</span>
-        <strong>Hike, Dine &amp; Unwind</strong>
-        <small>Guided Kijabe Hills hike + a meal at Café Ubuntu, Maai-Mahiu</small>
-        <span class="card-price">From KES 2,800 per person</span>
+    <fieldset class="event-package-options">
+      <legend>Choose your hike option</legend>
+      <label class="event-package-choice">
+        <input type="radio" name="eventPackage" value="breakfast" data-price="2800" data-name="Breakfast + Hike" checked required>
+        <span class="event-package-name">Breakfast + Hike</span>
+        <span class="event-package-detail">Café Ubuntu breakfast and a guided hike</span>
+        <strong>KES 2,800 per person</strong>
       </label>
-      <label class="experience-card experience-card--standard">
-        <input type="radio" name="bookingExperience" value="standard">
-        <span class="card-badge">🥾 Kijabe Adventures</span>
-        <strong>Standard Group Hike</strong>
-        <small>Guided hike only — no Café Ubuntu meal package</small>
-        <span class="card-price">Price varies by residency and hiker type</span>
+      <label class="event-package-choice">
+        <input type="radio" name="eventPackage" value="lunch" data-price="3400" data-name="Lunch + Hike">
+        <span class="event-package-name">Lunch + Hike</span>
+        <span class="event-package-detail">Café Ubuntu lunch and a guided hike</span>
+        <strong>KES 3,400 per person</strong>
+      </label>
+      <label class="event-package-choice">
+        <input type="radio" name="eventPackage" value="full" data-price="4200" data-name="Full Package">
+        <span class="event-package-name">Full Package</span>
+        <span class="event-package-detail">Breakfast, guided hike and lunch</span>
+        <strong>KES 4,200 per person</strong>
+      </label>
+      <label class="event-package-choice">
+        <input type="radio" name="eventPackage" value="standard" data-price="0" data-name="Standard Hike">
+        <span class="event-package-name">Standard Hike</span>
+        <span class="event-package-detail">Guided hike without a Café Ubuntu meal</span>
+        <strong>Price varies by residency and age</strong>
       </label>
     </fieldset>
 
-    <div class="ubuntu-package-panel" id="ubuntuBookingCalculator">
-      <header class="u-panel-header">
-        <h3>🍽️ Hike, Dine &amp; Unwind</h3>
-        <p>
-          A guided Kijabe Hills hike led by Kijabe Adventures, followed by a meal at
-          <strong>Café Ubuntu, Maai-Mahiu</strong>. Pick the package that suits your day:
-        </p>
-      </header>
-      <form id="ubuntuForm">
-        <fieldset class="u-packs">
-          <legend>Choose your Hike, Dine &amp; Unwind package</legend>
-          <label class="u-pack-card">
-            <input type="radio" name="package" value="2800" data-name="Breakfast + Hike" required>
-            <span class="u-pack-name">Breakfast + Hike</span>
-            <span class="u-pack-desc">Café Ubuntu breakfast, guided hike, water included</span>
-            <b class="u-pack-price">KES 2,800<small>per person</small></b>
-          </label>
-          <label class="u-pack-card">
-            <input type="radio" name="package" value="3400" data-name="Lunch + Hike">
-            <span class="u-pack-name">Lunch + Hike</span>
-            <span class="u-pack-desc">Guided hike + lunch at Café Ubuntu</span>
-            <b class="u-pack-price">KES 3,400<small>per person</small></b>
-          </label>
-          <label class="u-pack-card">
-            <input type="radio" name="package" value="4200" data-name="Full Package">
-            <span class="u-pack-name">Full Package ⭐</span>
-            <span class="u-pack-desc">Breakfast, guided hike &amp; lunch — the full day</span>
-            <b class="u-pack-price">KES 4,200<small>per person</small></b>
-          </label>
-        </fieldset>
-        <div class="ubuntu-form-grid">
-          <label>Destination
-            <select name="area" required>
-              <option value="">Select destination</option>
-              <option value="Kijabe Hills">Kijabe Hills</option>
-              <option value="Mount Longonot">Mount Longonot</option>
-              <option value="other">Another destination in Kenya</option>
-            </select>
-          </label>
-          <label id="uOtherWrap" hidden>Which destination?
-            <input name="other" autocomplete="off">
-          </label>
-          <label>Preferred date
-            <input type="date" name="date" required min="">
-          </label>
-          <label>Meal preference or dietary requirements
-            <input name="meal" placeholder="Café Ubuntu will confirm available menu choices">
-          </label>
-          <label>Transport
-            <select name="transport" required>
-              <option value="">Select transport</option>
-              <option value="Own transport">Own transport</option>
-              <option value="Please quote transport">Please quote transport</option>
-            </select>
-          </label>
-          <label>Adults
-            <input type="number" name="adults" min="0" step="1" value="1" inputmode="numeric">
-          </label>
-          <label>Children
-            <input type="number" name="children" min="0" step="1" value="0" inputmode="numeric">
-          </label>
-          <label>Your name
-            <input name="name" autocomplete="name" required>
-          </label>
-          <label>Phone number
-            <input type="tel" name="phone" autocomplete="tel" required>
-          </label>
-        </div>
-        <div class="u-total" aria-live="polite">
-          <p>Package subtotal <strong id="uTotal">KES 0</strong></p>
-          <p>30% booking deposit <strong id="uDeposit">KES 0</strong></p>
-          <p>Remaining balance <strong id="uBalance">KES 0</strong></p>
-        </div>
-        <p id="uError" class="u-wide" role="alert"></p>
-        <p class="u-partner-note">
-          🤝 Hosted by <strong>Kijabe Adventures</strong> (guided hike) and
-          <strong>Café Ubuntu, Maai-Mahiu</strong> (meals &amp; hospitality).
-          Café Ubuntu: <a href="tel:+254715022162">0715 022 162</a>
-        </p>
-        <p class="u-wide">Pay the booking deposit via M-Pesa: Lipa na M-Pesa → Buy Goods, Till Number <strong>5440810</strong>. Transport, entrance fees and other extra charges are quoted separately on WhatsApp.</p>
-        <button type="submit" class="cta-button primary u-wide">Request booking on WhatsApp</button>
-      </form>
-    </div>
-
-    <div id="standardBookingCalculator" hidden>
-    <h3>Standard Group Hike Calculator</h3>
+    <div id="eventBookingCalculator">
+    <h3>Group Hike Booking Details</h3>
     <p class="standard-calculator-note">
-      🥾 Guided hike only — no Café Ubuntu meal package included. Ideal if you prefer
-      to bring your own snacks or head home after the trail.
+      Enter your group details below. Meal package prices are per person; the standard hike uses the original residency and age-based prices.
     </p>
     <div class="form-grid">
       <!-- NAME -->
@@ -2090,6 +2015,7 @@ document.getElementById("year").textContent =
 <script src="js/longonot-share.js" defer></script>
 
 <script src="js/calculator.js" defer></script>
+<script src="js/ubuntu-packages.js" defer></script>
 <script src="js/js/next-hike.js" defer></script>
 <script src="js/mobile.js" defer></script>
 

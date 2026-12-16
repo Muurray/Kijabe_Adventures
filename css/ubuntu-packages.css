@@ -8,3 +8,12 @@
 .u-packs small{font-weight:400}
 .u-menu{list-style:none;padding:0}
 .u-menu li{padding:.35rem 0;border-bottom:1px solid #2d6a4f55}
+
+.event-package-options{border:0;padding:0;margin:0 0 2rem;display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.event-package-options legend{font-weight:700;margin-bottom:.75rem}
+.event-package-choice{display:grid;grid-template-columns:auto 1fr;align-items:start;gap:.4rem .65rem;border:2px solid #2d6a4f;border-radius:12px;padding:1rem;cursor:pointer}
+.event-package-choice:has(input:checked){background:#edf6ef;border-color:#1d5038}
+.event-package-choice input{grid-row:1 / 4;margin-top:.25rem;accent-color:#2d6a4f}
+.event-package-name{font-weight:700}
+.event-package-detail{font-size:.92rem;color:#42534a}
+.event-package-choice strong{grid-column:2}

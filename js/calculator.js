@@ -331,6 +331,7 @@ function initBookingCalculator(config) {
     const selectedType = hikerType?.value || "";
     const selectedPackage = packageInputs.find(input => input.checked) || null;
     const selectedPackageName = selectedPackage?.dataset.name || "";
+    const isUbuntuPackage = Number(selectedPackage?.dataset.price) > 0;
     const selectedDestination = destination?.value || config.destination || "";
     const hikers = totalHikers();
     const transportType = transport?.value || "";
@@ -382,9 +383,7 @@ function initBookingCalculator(config) {
     const counts = getCounts();
     const pricing = Object.fromEntries(
       Object.entries(priceMap).map(([key, [type, category, label]]) => {
-        const price = selectedPackage
-          ? Number(selectedPackage.dataset.price)
-          : config.prices?.[category]?.[type] ?? PricingEngine.getPrice(type, category);
+        const price = config.prices?.[category]?.[type] ?? PricingEngine.getPrice(type, category);
         return [key, {
           count: counts[key],
           price,
@@ -467,8 +466,10 @@ function initBookingCalculator(config) {
     };
 
     let message = `Hello Kijabe Adventures 👋🏾\n\nMy name is ${customerName}.\nPhone: ${customerPhone}\nDestination: ${selectedDestination}\n📅 Date: ${selectedDate}\n\n👥 Total Hikers: ${hikers}\n\n👤 GROUP BREAKDOWN`;
-    if (selectedPackageName) {
+    if (isUbuntuPackage) {
       message += `\n🍽️ Café Ubuntu package: ${selectedPackageName}`;
+    } else if (selectedPackageName) {
+      message += `\n🥾 Experience: ${selectedPackageName}`;
     }
 
     Object.values(pricing).forEach(item => {
@@ -493,7 +494,7 @@ function initBookingCalculator(config) {
         }
       }
     } else {
-      message += selectedPackageName
+      message += isUbuntuPackage
         ? `\n\n🥾 Package Cost: KES ${hikingTotal.toLocaleString()}`
         : `\n\n🥾 Hiking Cost: KES ${hikingTotal.toLocaleString()}`;
     }
@@ -593,113 +594,11 @@ function initBookingCalculator(config) {
   update();
 }
 
-function initUbuntuPackageCalculator() {
-  const form = document.querySelector("#ubuntuForm");
-  if (!form) return;
-
-  const packageInputs = [...form.querySelectorAll('input[name="package"]')];
-  const area = form.querySelector('[name="area"]');
-  const otherWrap = form.querySelector("#uOtherWrap");
-  const otherDestination = form.querySelector('[name="other"]');
-  const date = form.querySelector('[name="date"]');
-  const adults = form.querySelector('[name="adults"]');
-  const children = form.querySelector('[name="children"]');
-  const phone = form.querySelector('[name="phone"]');
-  const totalEl = form.querySelector("#uTotal");
-  const depositEl = form.querySelector("#uDeposit");
-  const balanceEl = form.querySelector("#uBalance");
-  const errorEl = form.querySelector("#uError");
-
-  const tomorrow = new Date();
-  tomorrow.setDate(tomorrow.getDate() + 1);
-  date.min = `${tomorrow.getFullYear()}-${String(tomorrow.getMonth() + 1).padStart(2, "0")}-${String(tomorrow.getDate()).padStart(2, "0")}`;
-
-  function update() {
-    const selectedPackage = packageInputs.find(input => input.checked);
-    const hikers = Math.max(0, Number(adults.value) || 0) + Math.max(0, Number(children.value) || 0);
-    const subtotal = selectedPackage ? Number(selectedPackage.value) * hikers : 0;
-    const deposit = Math.round(subtotal * 0.3);
-
-    totalEl.textContent = `KES ${subtotal.toLocaleString()}`;
-    depositEl.textContent = `KES ${deposit.toLocaleString()}`;
-    balanceEl.textContent = `KES ${(subtotal - deposit).toLocaleString()}`;
-
-    const isOtherDestination = area.value === "other";
-    otherWrap.hidden = !isOtherDestination;
-    otherDestination.required = isOtherDestination;
-    errorEl.textContent = "";
-  }
-
-  form.addEventListener("input", update);
-  form.addEventListener("change", update);
-  form.addEventListener("submit", event => {
-    event.preventDefault();
-    errorEl.textContent = "";
-
-    const normalizedPhone = phone.value.trim().replace(/[\s()-]/g, "");
-    const validPhone = /^(?:\+?254|0)?7\d{8}$/.test(normalizedPhone);
-    phone.setCustomValidity(validPhone ? "" : "Enter a valid Kenyan phone number.");
-    if (!form.reportValidity()) return;
-
-    if (Number(adults.value) < 1) {
-      errorEl.textContent = "Enter at least one adult to request a booking.";
-      adults.focus();
-      return;
-    }
-
-    const selectedPackage = packageInputs.find(input => input.checked);
-    const hikers = Number(adults.value) + Number(children.value);
-    const destination = area.value === "other" ? otherDestination.value.trim() : area.value;
-    const subtotal = Number(selectedPackage.value) * hikers;
-    const deposit = Math.round(subtotal * 0.3);
-    const balance = subtotal - deposit;
-    const packageName = selectedPackage.dataset.name;
-    const mealPreference = form.querySelector('[name="meal"]').value.trim() || "No preference provided";
-    const transport = form.querySelector('[name="transport"]').value;
-    const customerName = form.querySelector('[name="name"]').value.trim();
-    const message = [
-      "Hello Kijabe Adventures, I would like to request a Café Ubuntu hiking package booking.",
-      "",
-      `Name: ${customerName}`,
-      `Phone: ${phone.value.trim()}`,
-      `Destination: ${destination}`,
-      `Preferred date: ${date.value}`,
-      `Package: ${packageName}`,
-      `Adults: ${adults.value}`,
-      `Children: ${children.value}`,
-      `Meal preference/dietary requirements: ${mealPreference}`,
-      `Transport: ${transport}`,
-      `Package subtotal: KES ${subtotal.toLocaleString()}`,
-      `30% booking deposit: KES ${deposit.toLocaleString()}`,
-      `Remaining package balance: KES ${balance.toLocaleString()}`,
-      "",
-      "Transport, entrance fees and other extra charges are quoted separately. M-Pesa Till Number: 5440810."
-    ].join("\n");
-
-    window.location.assign(`https://wa.me/254743980340?text=${encodeURIComponent(message)}`);
-  });
-
-  update();
-}
-
 // ======================================
 // 🚀 INIT BOTH CALCULATORS
 // ======================================
 
 document.addEventListener("DOMContentLoaded", () => {
-  initUbuntuPackageCalculator();
-
-  const bookingExperienceInputs = [...document.querySelectorAll('input[name="bookingExperience"]')];
-  const ubuntuBookingCalculator = document.querySelector("#ubuntuBookingCalculator");
-  const standardBookingCalculator = document.querySelector("#standardBookingCalculator");
-  bookingExperienceInputs.forEach(input => {
-    input.addEventListener("change", () => {
-      const showUbuntu = input.value === "ubuntu" && input.checked;
-      ubuntuBookingCalculator.hidden = !showUbuntu;
-      standardBookingCalculator.hidden = showUbuntu;
-    });
-  });
-
   initBookingCalculator({
     name: "#customerName",
     phone: "#customerPhone",
@@ -763,6 +662,7 @@ document.addEventListener("DOMContentLoaded", () => {
     destination: SITE_CONFIG.destination,
     residency: "#eventResidency",
     hikerType: "#eventHikerType",
+    packageInputs: 'input[name="eventPackage"]',
     categories: {
       residentAdult: "#eventResidentAdults",
       residentStudent: "#eventResidentStudents",
@@ -780,7 +680,7 @@ document.addEventListener("DOMContentLoaded", () => {
       nairobi: 1000,
       kikuyu: 800
     },
-    groupWrapper: "#standardBookingCalculator .group-pricing",
+    groupWrapper: "#eventBookingCalculator .group-pricing",
     transportWrapper: "#eventTransportWrapper",
     privateTransportWrapper: "#eventPrivateTransportWrapper",
     sharedTransportWrapper: "#eventSharedTransportWrapper",
