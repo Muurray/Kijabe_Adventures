@@ -1529,6 +1529,59 @@ margin:auto;
 width:100%;
 border-radius:10px;
 }
+
+.how-to-join,
+.community-faq,
+.whatsapp-community{
+  max-width:900px;
+  margin:30px auto;
+  padding:30px 20px;
+  box-sizing:border-box;
+}
+
+.how-to-join ol{
+  max-width:700px;
+  margin:20px auto 0;
+  text-align:left;
+  line-height:1.8;
+  padding-left:24px;
+}
+
+.community-faq details{
+  max-width:700px;
+  margin:12px auto;
+  padding:14px 16px;
+  text-align:left;
+  background:#fff;
+  border:1px solid #dde7e0;
+  border-radius:10px;
+}
+
+.community-faq summary{
+  cursor:pointer;
+  font-weight:700;
+}
+
+.community-faq details p{
+  margin:10px 0 0;
+  line-height:1.7;
+}
+
+.instagram-actions,
+.whatsapp-actions{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:12px;
+  align-items:center;
+  margin-top:20px;
+}
+
+.instagram-actions .cta-button,
+.whatsapp-actions .cta-button,
+.whatsapp-actions .whatsapp-big-button{
+  margin:0;
+}
 a:focus,
 button:focus{
 outline:2px solid var(--accent);
