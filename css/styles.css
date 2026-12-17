@@ -1532,19 +1532,55 @@ border-radius:10px;
 
 .how-to-join,
 .community-faq,
-.whatsapp-community{
+.whatsapp-community,
+.community-events,
+.community-guidelines,
+.community-safety,
+.community-partners{
   max-width:900px;
   margin:30px auto;
   padding:30px 20px;
   box-sizing:border-box;
 }
 
-.how-to-join ol{
+.how-to-join ol,
+.community-guidelines ul,
+.community-safety ul{
   max-width:700px;
   margin:20px auto 0;
   text-align:left;
   line-height:1.8;
   padding-left:24px;
+}
+
+.community-event-list{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:16px;
+  max-width:800px;
+  padding:0;
+  margin:24px auto 0;
+  list-style:none;
+}
+
+.community-event-list li{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  padding:18px;
+  background:#fff;
+  border:1px solid #dde7e0;
+  border-radius:10px;
+  line-height:1.6;
+}
+
+.community-event-list strong{
+  color:#2e7d32;
+}
+
+.community-partners .cta-button,
+.community-safety .cta-button{
+  margin-top:20px;
 }
 
 .community-faq details{
