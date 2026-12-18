@@ -4869,3 +4869,508 @@ MODAL
         z-index: 10001;
     }
 }
+
+/* =========================================
+   KIJABE ADVENTURES COMMUNITY SECTION
+========================================= */
+
+.event-benefits {
+  padding: 75px 20px;
+  background: linear-gradient(180deg, #f4faf6 0%, #ffffff 100%);
+}
+
+.community-section-header {
+  max-width: 760px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.community-section-label {
+  display: inline-block;
+  padding: 8px 16px;
+  margin-bottom: 14px;
+  color: #24764b;
+  background: #e3f3e9;
+  border-radius: 30px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.community-section-header h2 {
+  margin: 0 0 16px;
+  color: #173d2b;
+  font-family: 'Roboto Condensed', sans-serif;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  line-height: 1.2;
+}
+
+.community-section-header > p {
+  max-width: 680px;
+  margin: 0 auto;
+  color: #5b6b61;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+/* MAIN COMMUNITY CARD */
+
+.community-qr-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  align-items: center;
+  gap: 40px;
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 40px;
+  background: #ffffff;
+  border: 1px solid #e3eee7;
+  border-radius: 22px;
+  box-shadow: 0 12px 35px rgba(26, 65, 43, 0.08);
+}
+
+.community-qr-content {
+  min-width: 0;
+}
+
+.community-qr-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 15px;
+  padding: 8px 13px;
+  color: #167c4b;
+  background: #e8f7ee;
+  border-radius: 30px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+.community-qr-label i {
+  font-size: 1rem;
+}
+
+.community-qr-content h3 {
+  margin: 0 0 14px;
+  color: #173d2b;
+  font-family: 'Roboto Condensed', sans-serif;
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  line-height: 1.2;
+}
+
+.community-qr-content > p {
+  color: #5d6b62;
+  line-height: 1.8;
+}
+
+/* COMMUNITY BENEFITS */
+
+.community-benefits-list {
+  display: grid;
+  gap: 17px;
+  margin: 25px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.community-benefits-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  color: #526258;
+  line-height: 1.6;
+}
+
+.community-benefits-list li > i {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 37px;
+  height: 37px;
+  color: #218653;
+  background: #eaf6ee;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.community-benefits-list li strong {
+  display: block;
+  margin-bottom: 2px;
+  color: #244532;
+}
+
+/* WHATSAPP BUTTON */
+
+.community-qr-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  width: fit-content;
+  max-width: 100%;
+  margin-top: 8px;
+  padding: 15px 23px;
+  color: #ffffff;
+  background: #20a464;
+  border: 2px solid #20a464;
+  border-radius: 9px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.community-qr-button:hover {
+  color: #ffffff;
+  background: #167c4b;
+  border-color: #167c4b;
+  transform: translateY(-2px);
+}
+
+.community-qr-button:focus-visible {
+  outline: 3px solid #173d2b;
+  outline-offset: 4px;
+}
+
+.community-qr-button .fa-whatsapp {
+  font-size: 1.3rem;
+}
+
+.community-qr-note {
+  margin: 14px 0 0;
+  font-size: 0.85rem;
+}
+
+/* QR CODE PANEL */
+
+.community-qr-image {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 25px 20px;
+  background: #f3faf5;
+  border: 1px solid #dceee2;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.community-qr-scan-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 17px;
+}
+
+.community-qr-scan-heading > i {
+  color: #218653;
+  font-size: 1.7rem;
+}
+
+.community-qr-scan-heading strong {
+  color: #214b32;
+  font-size: 1.1rem;
+}
+
+.community-qr-scan-heading span {
+  color: #68776d;
+  font-size: 0.85rem;
+}
+
+.community-qr-image img {
+  display: block;
+  width: 100%;
+  max-width: 225px;
+  height: auto;
+  padding: 8px;
+  background: #ffffff;
+  border: 1px solid #dfe9e2;
+  border-radius: 12px;
+  transition: transform 0.2s ease;
+}
+
+.community-qr-image a:hover img {
+  transform: scale(1.025);
+}
+
+.community-qr-caption {
+  margin-top: 15px;
+  color: #177744;
+  font-size: 0.85rem;
+  font-weight: 900;
+  letter-spacing: 1.8px;
+}
+
+.community-qr-brand {
+  margin-top: 6px;
+  color: #728076;
+  font-size: 0.8rem;
+}
+
+/* SECTION FOOTER */
+
+.community-section-footer {
+  margin: 25px auto 0;
+  color: #547260;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.community-section-footer i {
+  color: #d65b5b;
+  margin-right: 5px;
+}
+
+/* MOBILE */
+
+@media (max-width: 760px) {
+
+  .event-benefits {
+    padding: 50px 14px;
+  }
+
+  .community-qr-card {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 25px 18px;
+  }
+
+  .community-qr-content {
+    text-align: center;
+  }
+
+  .community-benefits-list {
+    text-align: left;
+  }
+
+  .community-qr-button {
+    width: 100%;
+    padding: 15px 12px;
+    font-size: 0.93rem;
+  }
+
+  .community-qr-image {
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto;
+  }
+
+  .community-qr-image img {
+    max-width: 220px;
+  }
+
+}
+
+/* =========================================
+   WHATSAPP CHANNEL SECTION
+========================================= */
+
+.whatsapp-channel-section {
+    padding: 65px 20px;
+    background: #f7faf8;
+}
+
+.channel-section-header {
+    max-width: 760px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.channel-eyebrow {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #16834a;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.channel-section-header h2 {
+    margin: 0 0 15px;
+    color: #173b2b;
+    font-size: clamp(1.7rem, 4vw, 2.4rem);
+    line-height: 1.25;
+}
+
+.channel-section-header p {
+    margin: 0;
+    color: #5c6b62;
+    line-height: 1.7;
+}
+
+.whatsapp-channel-card {
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr;
+    gap: 35px;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 38px;
+    background: #ffffff;
+    border: 1px solid #e2eee6;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(20, 65, 40, 0.07);
+}
+
+.channel-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    margin-bottom: 20px;
+    border-radius: 50%;
+    background: #e8f7ed;
+    color: #25D366;
+    font-size: 28px;
+}
+
+.channel-label {
+    color: #16834a;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+.channel-content h3 {
+    margin: 12px 0;
+    color: #173b2b;
+    font-size: 1.65rem;
+    line-height: 1.3;
+}
+
+.channel-content > p {
+    color: #627067;
+    line-height: 1.7;
+}
+
+.channel-benefits {
+    display: grid;
+    gap: 13px;
+    margin: 22px 0 26px;
+    padding: 0;
+    list-style: none;
+}
+
+.channel-benefits li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: #34483b;
+    line-height: 1.5;
+}
+
+.channel-benefits i {
+    margin-top: 3px;
+    color: #1d9b55;
+}
+
+.channel-follow-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+    padding: 15px 23px;
+    border-radius: 8px;
+    background: #25D366;
+    color: #ffffff;
+    font-weight: 800;
+    text-decoration: none;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.channel-follow-button:hover {
+    background: #159b49;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.channel-privacy-note {
+    margin-top: 13px;
+    font-size: 0.82rem;
+    color: #78857d;
+}
+
+.channel-qr-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px 18px;
+    border-radius: 15px;
+    background: #f2f8f4;
+    text-align: center;
+}
+
+.channel-qr-heading {
+    margin-bottom: 16px;
+    color: #16834a;
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.channel-qr-panel a {
+    display: block;
+    max-width: 260px;
+    width: 100%;
+}
+
+.channel-qr-panel img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    padding: 8px;
+    background: #ffffff;
+    border-radius: 10px;
+}
+
+.channel-qr-panel p {
+    max-width: 240px;
+    margin: 15px 0;
+    color: #64736a;
+    font-size: 0.88rem;
+    line-height: 1.5;
+}
+
+.channel-brand {
+    color: #173b2b;
+    font-size: 0.75rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 760px) {
+    .whatsapp-channel-section {
+        padding: 45px 15px;
+    }
+
+    .whatsapp-channel-card {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding: 24px 18px;
+    }
+
+    .channel-content h3 {
+        font-size: 1.4rem;
+    }
+
+    .channel-follow-button {
+        display: flex;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .channel-qr-panel {
+        padding: 22px 15px;
+    }
+
+    .channel-qr-panel a {
+        max-width: 230px;
+    }
+}
