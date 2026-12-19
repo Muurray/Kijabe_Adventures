@@ -110,12 +110,13 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
   {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
+    "@type": ["LocalBusiness", "TouristInformationCenter"]
     "@id": "https://kijabeadventures.com/#organization",
     "name": "Kijabe Adventures",
     "image": "https://kijabeadventures.com/images/kijabe-adventure-logo.png",
     "telephone": "+254743980340",
     "email": "info@kijabeadventures.com",
-    "url": "https://kijabeadventures.com",
+    "url": "https://kijabeadventures.com/",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Kijabe",
@@ -181,7 +182,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
       {
         "@type": "HowToStep",
         "name": "Pay the Booking Fee",
-        "text": "Pay the 30% booking fee via M-Pesa Till 5440810 to secure your hike, or pay the full booking amount in advance. Your booking is confirmed after payment is received. Meeting point or arranged pick-up details are shared after the 30% booking fee is received."
+        "text": "Pay the 30% booking fee via M-Pesa Till 3545977 to secure your hike, or pay the full booking amount in advance. Your booking is confirmed after payment is received. Meeting point or arranged pick-up details are shared after the 30% booking fee is received."
       },
       {
         "@type": "HowToStep",
@@ -193,46 +194,94 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
   </script>
 
   <!-- FAQPage — all 4 questions -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "What should I carry for a hike?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Comfortable shoes, water (1–2L), light snacks, hat, and a light jacket for wind."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Are the hikes beginner friendly?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. We group hikers by pace and offer beginner options on most trails."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What time do hikes start?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Most hikes start between 6:30–8:00 AM; sunrise options start earlier."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How do I confirm my spot?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Your booking is confirmed after your 30% booking fee or full payment is received. Meeting point or arranged pick-up details are shared after the 30% booking fee is received. If you paid the 30% fee, pay the remaining balance after meeting your assigned guides and before the hike begins."
-        }
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Who hosts the upcoming hikes and the private hikes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "All upcoming hikes are hosted by Kijabe Adventures and Café Ubuntu in Maai Mahiu. Hike, dine and unwind with a guided hike, great food and good company. Private group hikes are organised by Kijabe Adventures alone."
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "Question",
+      "name": "What Café Ubuntu packages are available and what do they cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Prices are per person. Breakfast + Hike is KES 2,800 and includes breakfast, a guided hike and water. Lunch + Hike is KES 3,400 and includes a guided hike and lunch. The Full Package is KES 4,200 and includes breakfast, a guided hike and lunch."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I join an upcoming hike without the Café Ubuntu meals?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Choose Standard Hike in the booking calculator on the Upcoming Hikes page. It is still a Kijabe Adventures × Café Ubuntu hike, but without the package meals, and the price depends on residency and age."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I book an upcoming hike?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open the Upcoming Hikes page, choose your package or Standard Hike, and add your group, residency and transport. The calculator shows your total and 30% booking fee. Pay the fee via M-Pesa Till 5440810, then confirm on WhatsApp. Upcoming hike dates are fixed, so there is no date to select."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is transport included in the package price?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Transport and optional parking are added by the calculator on top of the price. You can choose shared transport, private pickup, your own car, or a meeting point such as Café Ubuntu or the AIC Kijabe Hospital entrance."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is happy hour included?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Happy hour at Café Ubuntu is optional. Anything you buy there is paid for separately and is not part of the package price."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I carry?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Carry comfortable shoes, water (1–2L), a hat and a light jacket for wind. If you are hiking under the new Hike, Dine and Unwind packages, your meals are covered at Café Ubuntu. If you are not, for example on a Standard Hike or a private hike, carry light snacks."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are the hikes beginner friendly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We group hikers by pace and offer beginner options on most trails."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What time do hikes start?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Upcoming hikes follow the time shown on the Upcoming Hikes page. Private hikes usually start between 6:30–8:00 AM, with sunrise options earlier, and the time is agreed when you book."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I confirm my spot?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your booking is confirmed after your 30% booking fee or full payment is received. Meeting point or arranged pick-up details are shared after the 30% booking fee is received. If you paid the 30% fee, pay the remaining balance after meeting your assigned guides and before the hike begins."
+      }
+    }
+  ]
+}
+</script>
 
 </head>
 
@@ -288,7 +337,8 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     Loading...
 </a>
 </header>
-<div id="reading-progress"></div>
+
+<div id="reading-progress" aria-hidden="true"></div>
 <main>
 
 <!-- ===========================
@@ -391,7 +441,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
            <a href="https://x.com/intent/tweet?text=Join%20an%20upcoming%20guided%20hike%20with%20Kijabe%20Adventures&url=https://kijabeadventures.com/upcoming-hiking-events.html"
              target="_blank" rel="noopener"
              aria-label="Share on X">
-            <i class="fab fa-x"></i>
+           <i class="fa-brands fa-x-twitter"></i>
           </a>
         </div>
 
@@ -461,7 +511,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
              target="_blank"
              rel="noopener noreferrer"
              aria-label="Share on X">
-            <i class="fab fa-x"></i>
+           <i class="fa-brands fa-x-twitter"></i>
           </a>
         </div>
 
@@ -515,7 +565,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
       <div class="step-icon"><i class="fas fa-money-bill-wave" aria-hidden="true"></i></div>
       <h3>3. Pay &amp; Secure Your Slot</h3>
       <p>
-        Pay the <strong>30% booking fee</strong> via M-Pesa Till <strong>5440810</strong> to secure your hike, or pay the full booking amount in advance. Your booking is confirmed after payment is received. Meeting point or arranged pick-up details are shared after the 30% booking fee is received.
+        Pay the <strong>30% booking fee</strong> via M-Pesa Till <strong>3545977</strong> to secure your hike, or pay the full booking amount in advance. Your booking is confirmed after payment is received. Meeting point or arranged pick-up details are shared after the 30% booking fee is received.
       </p>
     </div>
 
@@ -568,20 +618,11 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
       </a>
     </article>
 
-    <article class="price-card">
-      <h3>Full-Day Escarpment</h3>
-      <p class="price">From KES 3,500</p>
-      <p>Challenging terrain, ridge walks, first-aid trained guides.</p>
-      <p class="price-trails">Ideal for: Kijabe Escarpment, Mt. Longonot</p>
-      <a href="/private-group-hikes.html" class="cta-button whatsapp">
-        Plan Private Hike
-      </a>
-    </article>
 <article class="price-card">
-  <h3>Waterfall & Nature Trails</h3>
+  <h3>Full-Day Escarpment, Waterfalls &amp; Nature Trails</h3>
   <p class="price">From KES 3,500</p>
-  <p>Explore scenic waterfalls, forest paths and beautiful natural landscapes with experienced guides.</p>
-  <p class="price-trails">Ideal for: Kijabe Waterfalls, Kinare Forest</p>
+  <p>Challenging ridge walks, scenic waterfalls and forest paths with first-aid trained guides.</p>
+  <p class="price-trails">Ideal for: Kijabe Escarpment, Kijabe Waterfalls, Kinale Forest, Mt. Longonot</p>
   <a href="/private-group-hikes.html" class="cta-button whatsapp">
     Plan Your Adventure
   </a>
@@ -812,7 +853,6 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 <script src="js/gallery-images.js" defer></script>
 <script src="js/gallery.js" defer></script>
 
-
 <!-- ===========================
      FAQ
 ============================ -->
@@ -821,36 +861,79 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
   <div class="faq-grid">
 
-    <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-      <h3 itemprop="name">What should I carry?</h3>
+    <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question" open>
+      <summary itemprop="name">Who hosts the upcoming hikes and the private hikes?</summary>
       <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-        <p itemprop="text">Comfortable shoes, water (1–2L), light snacks, hat, and a light jacket for wind.</p>
+        <p itemprop="text">All upcoming hikes are hosted by Kijabe Adventures and Café Ubuntu in Maai Mahiu. Hike, dine and unwind with a guided hike, great food and good company. Private group hikes are organised by Kijabe Adventures alone.</p>
       </div>
-    </div>
+    </details>
 
-    <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-      <h3 itemprop="name">Are the hikes beginner friendly?</h3>
+    <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <summary itemprop="name">What Café Ubuntu packages are available and what do they cost?</summary>
+      <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text">Prices are per person. Breakfast + Hike is KES 2,800 and includes breakfast, a guided hike and water. Lunch + Hike is KES 3,400 and includes a guided hike and lunch. The Full Package is KES 4,200 and includes breakfast, a guided hike and lunch.</p>
+      </div>
+    </details>
+
+    <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <summary itemprop="name">Can I join an upcoming hike without the Café Ubuntu meals?</summary>
+      <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text">Yes. Choose Standard Hike in the booking calculator on the Upcoming Hikes page. It is still a Kijabe Adventures × Café Ubuntu hike, but without the package meals, and the price depends on residency and age.</p>
+      </div>
+    </details>
+
+    <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <summary itemprop="name">How do I book an upcoming hike?</summary>
+      <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text">Open the Upcoming Hikes page, choose your package or Standard Hike, and add your group, residency and transport. The calculator shows your total and 30% booking fee. Pay the fee via M-Pesa Till 5440810, then confirm on WhatsApp. Upcoming hike dates are fixed, so there is no date to select.</p>
+      </div>
+    </details>
+
+    <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <summary itemprop="name">Is transport included in the package price?</summary>
+      <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text">No. Transport and optional parking are added by the calculator on top of the price. You can choose shared transport, private pickup, your own car, or a meeting point such as Café Ubuntu or the AIC Kijabe Hospital entrance.</p>
+      </div>
+    </details>
+
+    <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <summary itemprop="name">Is happy hour included?</summary>
+      <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text">Happy hour at Café Ubuntu is optional. Anything you buy there is paid for separately and is not part of the package price.</p>
+      </div>
+    </details>
+
+    <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <summary itemprop="name">What should I carry?</summary>
+      <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text">Carry comfortable shoes, water (1–2L), a hat and a light jacket for wind. If you are hiking under the new Hike, Dine and Unwind packages, your meals are covered at Café Ubuntu. If you are not, for example on a Standard Hike or a private hike, carry light snacks.</p>
+      </div>
+    </details>
+
+    <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <summary itemprop="name">Are the hikes beginner friendly?</summary>
       <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
         <p itemprop="text">Yes. We group hikers by pace and offer beginner options on most trails.</p>
       </div>
-    </div>
+    </details>
 
-    <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-      <h3 itemprop="name">What time do hikes start?</h3>
+    <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <summary itemprop="name">What time do hikes start?</summary>
       <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
-        <p itemprop="text">Most hikes start between 6:30–8:00 AM; sunrise options start earlier.</p>
+        <p itemprop="text">Upcoming hikes follow the time shown on the Upcoming Hikes page. Private hikes usually start between 6:30–8:00 AM, with sunrise options earlier, and the time is agreed when you book.</p>
       </div>
-    </div>
+    </details>
 
-    <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
-      <h3 itemprop="name">How do I confirm my spot?</h3>
+    <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <summary itemprop="name">How do I confirm my spot?</summary>
       <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
         <p itemprop="text">Your booking is confirmed after your 30% booking fee or full payment is received. Meeting point or arranged pick-up details are shared after the 30% booking fee is received. If you paid the 30% fee, pay the remaining balance after meeting your assigned guides and before the hike begins.</p>
       </div>
-    </div>
+    </details>
 
   </div>
 </section>
+
 
 <!-- ===========================
      EXPLORE MORE
@@ -1053,11 +1136,13 @@ document.getElementById("year").textContent =
 </script>
 <script>
   window.addEventListener("scroll", () => {
-    const winScroll = document.documentElement.scrollTop;
-    const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-    const scrolled = (winScroll / height) * 100;
-    document.getElementById("reading-progress").style.width = scrolled + "%";
-  });
+  const bar = document.getElementById("reading-progress");
+  if (!bar) return;
+  const winScroll = document.documentElement.scrollTop;
+  const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  if (height <= 0) { bar.style.width = "0%"; return; }
+  bar.style.width = Math.min(100, (winScroll / height) * 100) + "%";
+}, { passive: true });
 </script>
 <script src="js/config.js" defer></script>
 <script src="js/countdown.js" defer></script>
