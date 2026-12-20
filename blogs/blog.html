@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Condensed:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="index, follow" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
 
   <title>Kenya Hiking Blog: Trails, Guides & Hiking Tips | Kijabe Adventures</title>
 
@@ -45,8 +45,13 @@
   <meta name="twitter:description"
     content="Practical Kenya hiking guides, trail advice, safety tips and adventure stories for hikers and outdoor travelers." />
   <meta name="twitter:image" content="https://kijabeadventures.com/images/nature-trail.webp" />
-
-  <!-- ===========================
+  <meta property="og:image:alt" content="Forest trail in Kenya — Kijabe Adventures hiking blog">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:locale" content="en_KE">
+  <meta name="twitter:image:alt" content="Kenya hiking trail">
+  <meta name="twitter:site" content="@KijabeAdventures">
+  <meta name="twitter:creator" content="@KijabeAdventures">
+    <!-- ===========================
        FAVICONS
   ============================ -->
   <link rel="apple-touch-icon" sizes="180x180" href="../images/favicons/apple-touch-icon.png">
@@ -89,6 +94,58 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     "name": "Kijabe Adventures Hiking Blog",
     "description": "Kenya hiking guides, trail tips, safety advice and outdoor adventure stories covering Kijabe Hills, Nairobi day hikes and other destinations.",
     "url": "https://kijabeadventures.com/blogs/blog.html",
+    "blogPost": [
+      {
+        "@type": "BlogPosting",
+        "headline": "10 Essential Safari Hiking Tips for Beginners",
+        "url": "https://kijabeadventures.com/blogs/safari-tips.html"
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Is Kenya Safe for Tourists?",
+        "url": "https://kijabeadventures.com/blogs/kenya-safety.html"
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "How Expensive Is a Safari?",
+        "url": "https://kijabeadventures.com/blogs/safari-cost.html"
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "What Is the Big Five?",
+        "url": "https://kijabeadventures.com/blogs/big-five.html"
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Best Time to Hike Each Mountain in Kenya",
+        "url": "https://kijabeadventures.com/blogs/blog-best-time-to-hike.html"
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Why Forest Conservation Matters for Hikers",
+        "url": "https://kijabeadventures.com/blogs/blog-forest-conservation.html"
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Complete Guide to Mount Longonot",
+        "url": "https://kijabeadventures.com/blogs/blog-mountain-climbing-prep.html"
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Best Day Hikes Near Nairobi",
+        "url": "https://kijabeadventures.com/blogs/blog-nairobi-day-hikes.html"
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Scavenger Hunt Hikes in Kenya",
+        "url": "https://kijabeadventures.com/blogs/blog-scavenger-hunt-hikes.html"
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Old Kijabe Township: History & Hiking",
+        "url": "https://kijabeadventures.com/blogs/old-kijabe-township.html"
+      }
+    ],
     "publisher": {
       "@type": "Organization",
       "name": "Kijabe Adventures",
@@ -135,9 +192,10 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
   <div class="logo">
     <a href="/" aria-label="Kijabe Adventures Home">
       <img src="../images/kijabe-adventure-logo.png"
-           alt="Kijabe Adventures Logo"
+           alt="Kijabe Adventures guided hiking and touring logo"
            width="140"
            height="48"
+           loading="eager"
            fetchpriority="high">
     </a>
     <span class="logo-text">Kijabe Adventures</span>
@@ -159,7 +217,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     <a href="/contact.html">Contact Us</a>
     <a href="/community.html">Community</a>
     <a href="/gallery.html">Gallery</a>
-    <a href="/blogs/blog.html" class="active">Blog</a>
+    <a href="/blogs/blog.html" class="active" aria-current="page">Blog</a>
   
   </nav>
  <!-- NEXT HIKE BADGE -->
@@ -167,15 +225,15 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     Loading...
   </a>
 </header>
-<div id="reading-progress"></div>
+<div id="reading-progress" aria-hidden="true"></div>
 
 <main class="page-content">
 
   <!-- ===========================
        PAGE HERO
   ============================ -->
-  <section class="page-hero">
-    <h1>Kenya Hiking Blog: Trails, Guides, Tips & Adventure Stories</h1>
+  <section class="page-hero" aria-labelledby="blog-hero-title">
+    <h1 id="blog-hero-title">Kenya Hiking Blog: Trails, Guides, Tips & Adventure Stories</h1>
     <p>Practical hiking guides, trail advice, safety tips and outdoor stories for exploring Kijabe Hills and hiking destinations across Kenya.</p>
   </section>
 
@@ -232,6 +290,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         <div class="blog-card-body">
           <h3>10 Essential Safari Hiking Tips for Beginners</h3>
           <p>Learn the top tips for planning your first safari hike in Kenya, from gear to safety.</p>
+          <p class="blog-card-author">By Kijabe Adventures</p>
           <a href="/blogs/safari-tips.html" class="blog-btn">Read More</a>
     
         </div>
@@ -249,6 +308,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         <div class="blog-card-body">
           <h3>Is Kenya Safe for Tourists?</h3>
           <p>A complete breakdown of safety, areas to avoid, and safari security advice.</p>
+          <p class="blog-card-author">By Kijabe Adventures</p>
           <a href="/blogs/kenya-safety.html" class="blog-btn">Read More</a>
 
         </div>
@@ -266,6 +326,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         <div class="blog-card-body">
           <h3>How Expensive Is a Safari?</h3>
           <p>A full cost breakdown for budget, mid-range, and luxury safari travelers.</p>
+          <p class="blog-card-author">By Kijabe Adventures</p>
           <a href="/blogs/safari-cost.html" class="blog-btn">Read More</a>
 
         </div>
@@ -283,6 +344,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         <div class="blog-card-body">
           <h3>What Is the Big Five?</h3>
           <p>Meet Africa's most iconic animals and discover where to find them in Kenya.</p>
+          <p class="blog-card-author">By Kijabe Adventures</p>
           <a href="/blogs/big-five.html" class="blog-btn">Read More</a>
          
         </div>
@@ -300,6 +362,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         <div class="blog-card-body">
           <h3>Best Time to Hike Each Mountain in Kenya</h3>
           <p>Seasonal hiking windows and weather tips to pick the perfect day for each trail.</p>
+          <p class="blog-card-author">By Kijabe Adventures</p>
           <a href="/blogs/blog-best-time-to-hike.html" class="blog-btn">Read More</a>
           
         </div>
@@ -317,6 +380,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         <div class="blog-card-body">
           <h3>Why Forest Conservation Matters for Hikers</h3>
           <p>How hikers can help protect Kenya's forests and trails for future generations.</p>
+          <p class="blog-card-author">By Kijabe Adventures</p>
           <a href="/blogs/blog-forest-conservation.html" class="blog-btn">Read More</a>
           
         </div>
@@ -327,6 +391,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     class="blog-card"
     data-title="mount longonot guide"
     data-category="destinations hiking">
+        <span class="blog-card-popular">🔥 Popular</span>
         <img src="../images/blogs/mt longonot.jpeg"
              alt="Mount Longonot crater rim hike in Kenya"
              width="400" height="260"
@@ -334,6 +399,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         <div class="blog-card-body">
           <h3>Complete Guide to Mount Longonot</h3>
           <p>Preparation tips, route overview, and safety advice for Mount Longonot expeditions.</p>
+          <p class="blog-card-author">By Kijabe Adventures</p>
           <a href="/blogs/blog-mountain-climbing-prep.html" class="blog-btn">Read More</a>
 
         </div>
@@ -351,6 +417,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         <div class="blog-card-body">
           <h3>Best Day Hikes Near Nairobi</h3>
           <p>Quick, accessible hikes around Nairobi perfect for weekend adventures.</p>
+          <p class="blog-card-author">By Kijabe Adventures</p>
           <a href="/blogs/blog-nairobi-day-hikes.html" class="blog-btn">Read More</a>
           
         </div>
@@ -368,6 +435,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         <div class="blog-card-body">
           <h3>Scavenger Hunt Hikes in Kenya</h3>
           <p>Fun and engaging outdoor activities for families and groups across Kenya's trails.</p>
+          <p class="blog-card-author">By Kijabe Adventures</p>
           <a href="/blogs/blog-scavenger-hunt-hikes.html" class="blog-btn">Read More</a>
          
         </div>
@@ -385,6 +453,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         <div class="blog-card-body">
           <h3>Old Kijabe Township: History & Hiking</h3>
           <p>Discover Kijabe’s railway heritage, escarpment views, and why it is one of Kenya's best hiking destinations.</p>
+          <p class="blog-card-author">By Kijabe Adventures</p>
           <a href="/blogs/old-kijabe-township.html" class="blog-btn">Read More</a>
          
         </div>
@@ -394,6 +463,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     class="blog-card"
     data-title="Hire a Local Guide for Kijabe Hills & Kijabe Forest"
     data-category="history destinations hiking">
+        <span class="blog-card-popular">🔥 Popular</span>
         <img src="../images/blogs/hiking-nov-dec/forest-hiking-trail.webp"
              alt="Hire a Local Guide for Kijabe Hills"
              width="400" height="260"
@@ -403,6 +473,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
     <p>Looking to hire a local hiking guide in Kijabe? Kijabe Adventures offers experienced local guides for Kijabe Hills, Kijabe Forest, and Old Kijabe Township.
     </p>
+          <p class="blog-card-author">By Kijabe Adventures</p>
           <a href="/blogs/hire-local-guide-kijabe-hills.html" class="blog-btn">Read More</a>
           
         </div>
@@ -421,6 +492,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
     <p>Looking to hike this weekend in Kenya? Kijabe Adventures offers guided hikes in Kijabe Hills, Kijabe Forest, and Old Kijabe Township.
     </p>
+          <p class="blog-card-author">By Kijabe Adventures</p>
           <a href="/blogs/hikes-this-weekend-kenya.html" class="blog-btn">Read More</a>
          
         
@@ -432,7 +504,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     data-title="Hiking Groups in Kenya | Guided Group Hikes & Private Hikes | Kijabe Adventures"
     data-category="hiking travel">
         <img src="../images/blogs/hiking-nov-dec/group-hiking.webp"
-             alt="Hire a Local Guide for Kijabe Hills"
+             alt="Group of hikers on a guided Kenya trail"
              width="400" height="260"
              loading="lazy">
         <div class="blog-card-body">
@@ -440,6 +512,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
     <p>Searching for <strong>hiking groups in Kenya</strong>? Joining an organized group can make it easier to discover new trails, meet other outdoor enthusiasts and enjoy a guided experience.
     </p>
+          <p class="blog-card-author">By Kijabe Adventures</p>
           <a href="/blogs/hiking-groups-in-kenya.html" class="blog-btn">Read More</a>
          
         </div>
@@ -450,14 +523,15 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     data-title="Kijabe Hills & Hot Springs | Hiking, Waterfalls & Old Kijabe | Kijabe Adventures"
     data-category="hiking destinations history travel">
         <img src="../images/blogs/hiking-nov-dec/kijabe-railway-hiking.webp"
-             alt="Hire a Local Guide for Kijabe Hills"
+             alt="Kijabe Hills trail with waterfalls and Rift Valley views"
              width="400" height="260"
              loading="lazy">
         <div class="blog-card-body">
           <h3>Kijabe Hills & Hot Springs | Hiking, Waterfalls & Old Kijabe | Kijabe Adventures</h3>
 
-    <p>Kijabe Hills</strong> is known for its scenic Great Rift Valley landscapes, highland trails, waterfalls, river scenery and historic Old Kijabe Township. The area has also been associated with natural hot springs that have attracted hikers and visitors interested in exploring the wider Kijabe landscape.
+    <p><strong>Kijabe Hills</strong> is known for its scenic Great Rift Valley landscapes, highland trails, waterfalls, river scenery and historic Old Kijabe Township. The area has also been associated with natural hot springs that have attracted hikers and visitors interested in exploring the wider Kijabe landscape.
     </p>
+          <p class="blog-card-author">By Kijabe Adventures</p>
           <a href="/blogs/kijabe-hills-hot-springs.html" class="blog-btn">Read More</a>
            
         </div>
@@ -468,13 +542,14 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     data-title="Best Places for Hotsprings in Kenya | Kijabe Adventures"
     data-category="hiking destinations history travel">
         <img src="../images/kijabe new images/kijabe new.webp"
-             alt="Hire a Local Guide for Kijabe Hills"
+             alt="Natural hot springs landscape in Kenya"
              width="400" height="260"
              loading="lazy">
         <div class="blog-card-body">
           <h3>Best Places for Hotsprings in Kenya | Kijabe Adventures</h3>
     <p>Looking for the best places for hotsprings in Kenya? Kijabe Adventures offers guided hikes to Kijabe Hills, Kijabe Forest, and Old Kijabe Township, where you can explore natural hot springs and scenic landscapes.
     </p>
+          <p class="blog-card-author">By Kijabe Adventures</p>
           <a href="/blogs/best-places-for-hot-springs-in-kenya.html" class="blog-btn">Read More</a>
          
     </div>
@@ -491,6 +566,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         <div class="blog-card-body">
           <h3>How Much Does Hiking Cost in Kenya?</h3>
           <p>See a practical breakdown of KFS and KWS fees, parking, guide fees, transport and guided Kijabe Hills hiking packages.</p>
+          <p class="blog-card-author">By Kijabe Adventures</p>
           <a href="/blogs/cost-of-hiking-kenya.html" class="blog-btn">Read More</a>
         </div>
       </article>
@@ -506,6 +582,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         <div class="blog-card-body">
           <h3>Kinale Forest Hiking Guide: Trails, Bird Watching &amp; Tree Planting</h3>
           <p>Plan a guided forest walk, spot birds, explore local heritage and learn how to arrange a tree-planting day.</p>
+          <p class="blog-card-author">By Kijabe Adventures</p>
           <a href="/blogs/kinale-forest-hiking-guide.html" class="blog-btn">Read More</a>
         </div>
       </article>
@@ -515,6 +592,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         class="blog-card"
         data-title="Kijabe Hills Hiking Guide"
         data-category="hiking destinations">
+        <span class="blog-card-popular">🔥 Popular</span>
         <img src="../images/kijabe-hills.webp"
              alt="Hiking trails and scenic views in Kijabe Hills"
              width="400" height="260"
@@ -522,6 +600,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         <div class="blog-card-body">
           <h3>Kijabe Hills Hiking Guide</h3>
           <p>Explore Kijabe Hills trails, difficulty, scenic viewpoints, what to pack and how to book a guided hike.</p>
+          <p class="blog-card-author">By Kijabe Adventures</p>
           <a href="/blogs/kijabe-hills-hiking-guide.html" class="blog-btn">Read More</a>
         </div>
       </article>
@@ -538,6 +617,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         <div class="blog-card-body">
           <h3>Cafe Ubuntu &amp; Kijabe Adventures</h3>
           <p>Learn about the Maai Mahiu partnership, hiking meeting point, team-building activities and post-hike dining.</p>
+          <p class="blog-card-author">By Kijabe Adventures</p>
           <a href="/blogs/cafe-ubuntu-partnership.html" class="blog-btn">Read More</a>
         </div>
       </article>
@@ -545,7 +625,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
       <article
         class="blog-card"
         data-title="Affordable Hiking Tours in Kenya"
-        data-category="hiking deals">
+        data-category="hiking travel">
         <img src="../images/blogs/hiking-nov-dec/kijabe-hills-summit.webp"
              alt="Affordable hiking tours in Kenya"
              width="400" height="260"
@@ -553,25 +633,11 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         <div class="blog-card-body">
           <h3>Affordable Hiking Tours in Kenya</h3>
           <p>Discover budget-friendly hiking options in Kenya, from scenic trails to cultural experiences.</p>
+          <p class="blog-card-author">By Kijabe Adventures</p>
           <a href="/blogs/affordable-hiking-trips-kenya.html" class="blog-btn">Read More</a>
         </div>
       </article>
-      <!-- CARD 21 -->
-      <article
-        class="blog-card"
-        data-title="Kijabe Hills Hot Springs"
-        data-category="hiking destinations">
-        <img src="../images/blogs/hiking-nov-dec/kijabe waterfalls.webp"
-             alt="Hot springs in Kijabe Hills"
-             width="400" height="260"
-             loading="lazy">
-        <div class="blog-card-body">
-          <h3>Kijabe Hills Hot Springs</h3>
-          <p>Explore the natural hot springs in Kijabe Hills and enjoy the therapeutic benefits of geothermal waters.</p>
-          <a href="/blogs/kijabe-hills-hot-springs.html" class="blog-btn">Read More</a>
-        </div>
-      </article>
-    </main>
+    </div>
     <!-- /#blogGrid -->
 
     <!-- PAGINATION -->
@@ -584,8 +650,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         Next &rarr;
       </button>
     </nav>
-
-  </section>
+  </main>
 
  <nav class="breadcrumbs" aria-label="Breadcrumb">
       <a href="/">Home</a> ›
@@ -598,7 +663,8 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 <img src="../images/kijabe-adventure-logo.png"
      alt="Kijabe Adventures"
      width="50"
-     height="50">
+     height="50"
+     loading="lazy">
 
 <div>
 
@@ -651,9 +717,9 @@ Every article is based on firsthand trail experience, local knowledge, and a com
           <i class="fab fa-instagram" aria-hidden="true"></i>
         </a>
     <a href="https://x.com/KijabeAdventures"
-         target="_blank" rel="noopener noreferrer">
-         <i class="fa-brands fa-x-twitter"></i></a>
-        </a>
+         target="_blank" rel="noopener noreferrer" aria-label="Follow us on X">
+         <i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+
         <a href="https://wa.me/254743980340"
            target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
           <i class="fab fa-whatsapp" aria-hidden="true"></i>
@@ -672,7 +738,16 @@ Every article is based on firsthand trail experience, local knowledge, and a com
       </ul>
     </div>
 
+
   </div>
+  <aside class="blog-tags" aria-label="Popular hiking topics">
+  <h2>Browse by Topic</h2>
+  <a href="/blogs/blog.html#hiking">Hiking Guides</a>
+  <a href="/blogs/blog.html#destinations">Kenya Destinations</a>
+  <a href="/blogs/blog.html#safety">Safety Tips</a>
+  <a href="/blogs/blog.html#conservation">Conservation</a>
+  <a href="/blogs/blog.html#family">Family Hikes</a>
+</aside>
 
   <p class="copyright">
     &copy; <span id="year"></span> Kijabe Adventures. All rights reserved.
@@ -696,43 +771,18 @@ Every article is based on firsthand trail experience, local knowledge, and a com
 ============================ -->
 
 <script>
-  document.getElementById("year").textContent = new Date().getFullYear();
+  const yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
 </script>
 <script>
+  const readingProgress = document.getElementById("reading-progress");
   window.addEventListener("scroll", () => {
     const winScroll = document.documentElement.scrollTop;
     const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-    const scrolled = (winScroll / height) * 100;
-    document.getElementById("reading-progress").style.width = scrolled + "%";
-  });
-</script>
-
-<!-- Copy-link buttons -->
-<script>
-  document.querySelectorAll('.share-copy').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var url = btn.dataset.url;
-      if (!url) return;
-      navigator.clipboard.writeText(url).then(function () {
-        var icon = btn.querySelector('i');
-        if (icon) {
-          icon.classList.replace('fa-link', 'fa-check');
-          setTimeout(function () {
-            icon.classList.replace('fa-check', 'fa-link');
-          }, 1800);
-        }
-      }).catch(function () {
-        /* fallback for older browsers */
-        var ta = document.createElement('textarea');
-        ta.value = url;
-        ta.style.position = 'fixed';
-        ta.style.opacity = '0';
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand('copy');
-        document.body.removeChild(ta);
-      });
-    });
+    const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+    if (readingProgress) {
+      readingProgress.style.width = Math.min(100, Math.max(0, scrolled)) + "%";
+    }
   });
 </script>
 
@@ -742,53 +792,100 @@ Every article is based on firsthand trail experience, local knowledge, and a com
 
     const searchBar = document.getElementById("searchBar");
     const filterButtons = document.querySelectorAll(".filter-btn");
-    const cards = document.querySelectorAll(".blog-card");
+    const cards = Array.from(document.querySelectorAll(".blog-card"));
+    const blogGrid = document.getElementById("blogGrid");
+    const pagination = document.getElementById("featuredPagination");
+    const previousButton = document.getElementById("featuredPrevBtn");
+    const nextButton = document.getElementById("featuredNextBtn");
+    const pageIndicator = document.getElementById("pageIndicator");
+    const priorityPaths = [
+        "/blogs/kijabe-hills-hiking-guide.html",
+        "/blogs/blog-mountain-climbing-prep.html",
+        "/blogs/hire-local-guide-kijabe-hills.html",
+        "/blogs/kijabe-hills-hot-springs.html",
+        "/blogs/best-places-for-hot-springs-in-kenya.html",
+        "/blogs/hikes-this-weekend-kenya.html",
+        "/blogs/cost-of-hiking-kenya.html",
+        "/blogs/kinale-forest-hiking-guide.html",
+        "/blogs/old-kijabe-township.html",
+        "/blogs/hiking-groups-in-kenya.html",
+        "/blogs/blog-nairobi-day-hikes.html",
+        "/blogs/blog-best-time-to-hike.html"
+    ];
+    const priorityByPath = new Map(priorityPaths.map((path, index) => [path, index]));
+    const originalOrder = new Map(cards.map((card, index) => [card, index]));
+    const getPriority = card => {
+        const path = card.querySelector(".blog-btn").getAttribute("href");
+        return priorityByPath.has(path)
+            ? priorityByPath.get(path)
+            : priorityPaths.length + originalOrder.get(card);
+    };
+    cards.sort((first, second) => getPriority(first) - getPriority(second));
+    cards.forEach(card => blogGrid.appendChild(card));
 
+    const cardsPerPage = 12;
+    let currentPage = 1;
     let selectedCategory = "all";
 
-    function filterCards() {
+    function renderCards() {
+        const search = searchBar.value.trim().toLowerCase();
+        const filteredCards = cards.filter(card => {
+            const title = (card.dataset.title || "").toLowerCase();
+            const categories = (card.dataset.category || "").split(/\s+/);
+            return title.includes(search) &&
+                (selectedCategory === "all" || categories.includes(selectedCategory));
+        });
 
-        const search = searchBar.value.toLowerCase();
+        const pageCount = Math.max(1, Math.ceil(filteredCards.length / cardsPerPage));
+        currentPage = Math.min(currentPage, pageCount);
+        const firstCardIndex = (currentPage - 1) * cardsPerPage;
+        const visibleCards = new Set(filteredCards.slice(firstCardIndex, firstCardIndex + cardsPerPage));
 
         cards.forEach(card => {
-
-            const title = card.dataset.title.toLowerCase();
-            const categories = card.dataset.category || "";
-
-            const matchesSearch = title.includes(search);
-
-            const matchesCategory =
-                selectedCategory === "all" ||
-                categories.includes(selectedCategory);
-
-            card.style.display =
-                (matchesSearch && matchesCategory)
-                ? ""
-                : "none";
-
+            card.style.display = visibleCards.has(card) ? "" : "none";
         });
 
+        if (pageIndicator) {
+            pageIndicator.textContent = filteredCards.length
+                ? `Page ${currentPage} of ${pageCount}`
+                : "No articles found";
+        }
+        if (previousButton) previousButton.disabled = currentPage <= 1;
+        if (nextButton) nextButton.disabled = currentPage >= pageCount;
+        if (pagination) pagination.hidden = pageCount <= 1;
     }
 
-    searchBar.addEventListener("input", filterCards);
-
-    filterButtons.forEach(button => {
-
-        button.addEventListener("click", function () {
-
-            filterButtons.forEach(btn =>
-                btn.classList.remove("active"));
-
-            this.classList.add("active");
-
-            selectedCategory = this.dataset.category;
-
-            filterCards();
-
-        });
-
+    searchBar.addEventListener("input", function () {
+        currentPage = 1;
+        renderCards();
     });
 
+    filterButtons.forEach(button => {
+        button.addEventListener("click", function () {
+            filterButtons.forEach(btn => btn.classList.remove("active"));
+            this.classList.add("active");
+            selectedCategory = this.dataset.category || "all";
+            currentPage = 1;
+            renderCards();
+        });
+    });
+
+    if (previousButton) {
+        previousButton.addEventListener("click", function () {
+            if (currentPage > 1) {
+                currentPage -= 1;
+                renderCards();
+            }
+        });
+    }
+    if (nextButton) {
+        nextButton.addEventListener("click", function () {
+            currentPage += 1;
+            renderCards();
+        });
+    }
+
+    renderCards();
 });
 </script>
 
@@ -822,8 +919,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
     updateHeaderHeight();
 
-    const observer = new ResizeObserver(updateHeaderHeight);
-    observer.observe(header);
+    if (typeof ResizeObserver !== "undefined") {
+        const observer = new ResizeObserver(updateHeaderHeight);
+        observer.observe(header);
+    }
 
     window.addEventListener("resize", updateHeaderHeight);
 });

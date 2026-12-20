@@ -711,6 +711,20 @@ section ul {
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
+.blog-card-popular {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 1;
+  padding: 0.35rem 0.65rem;
+  border-radius: 999px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
 .blog-card:hover {
   transform: translateY(-4px);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
@@ -757,6 +771,13 @@ section ul {
   margin: 0.5rem 0;
   color: #555;
   line-height: 1.6;
+}
+
+.blog-card .blog-card-author {
+  margin: 0.75rem 0 0;
+  color: var(--primary);
+  font-size: 0.875rem;
+  font-weight: 600;
 }
 
 .read-more,

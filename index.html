@@ -16,7 +16,7 @@
   <meta name="keywords"
     content="Kijabe Adventures, hiking Kenya, guided hikes Kenya, Outdoor hiking Kenya, Ngong Hills hiking, Kijabe trails, Kenya tourism, eco tours Kenya" />
   <meta name="author" content="Kijabe Adventures" />
-  <meta name="robots" content="index, follow" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
 
   <!-- Canonical URL -->
   <link rel="canonical" href="https://kijabeadventures.com/" />
@@ -30,9 +30,12 @@
   <meta property="og:url" content="https://kijabeadventures.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://kijabeadventures.com/images/ngong-hills.webp" />
+  <meta property="og:image:alt" content="Hikers on the Ngong Hills trail in Kenya with Rift Valley views" />
+  <meta property="og:image:type" content="image/webp" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:site_name" content="Kijabe Adventures" />
+  <meta property="og:locale" content="en_KE" />
 
   <!-- ===========================
        TWITTER CARD
@@ -42,6 +45,9 @@
   <meta name="twitter:description"
     content="Guided hiking and touring experiences across Kenya. Safe. Sustainable. Memorable." />
   <meta name="twitter:image" content="https://kijabeadventures.com/images/ngong-hills.webp" />
+  <meta name="twitter:image:alt" content="Hikers on the Ngong Hills trail in Kenya" />
+  <meta name="twitter:site" content="@KijabeAdventures" />
+  <meta name="twitter:creator" content="@KijabeAdventures" />
 
   <!-- ===========================
        FAVICONS
@@ -101,7 +107,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     crossorigin="anonymous"></script>
   <meta name="google-adsense-account" content="ca-pub-3754507736699545">
 
-  <!-- ===========================
+<!-- ===========================
        STRUCTURED DATA
   ============================ -->
 
@@ -109,7 +115,6 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
     "@type": ["LocalBusiness", "TouristInformationCenter"],
     "@id": "https://kijabeadventures.com/#organization",
     "name": "Kijabe Adventures",
@@ -128,7 +133,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
       "latitude": -0.9328,
       "longitude": 36.5842
     },
-    "priceRange": "KES 1,900 – KES 3,500",
+    "priceRange": "KES 1,900 – KES 4,200",
     "sameAs": [
       "https://web.facebook.com/profile.php?id=61587034792994",
       "https://www.instagram.com/kijabe_adventures",
@@ -158,7 +163,40 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         "name": "Kenya"
       }
     },
-    "touristType": "Hikers"
+    "touristType": "Hikers",
+    "itinerary": {
+      "@type": "ItemList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Kijabe Hills hike"},
+        {"@type": "ListItem", "position": 2, "name": "Ngong Hills hike"},
+        {"@type": "ListItem", "position": 3, "name": "Karura Forest walk"},
+        {"@type": "ListItem", "position": 4, "name": "Mount Longonot hike"}
+      ]
+    },
+    "offers": {
+      "@type": "AggregateOffer",
+      "priceCurrency": "KES",
+      "lowPrice": 1900,
+      "highPrice": 4200,
+      "offerCount": 4,
+      "url": "https://kijabeadventures.com/upcoming-hiking-events.html"
+    }
+  }
+  </script>
+
+  <!-- BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://kijabeadventures.com/"
+      }
+    ]
   }
   </script>
 
@@ -182,7 +220,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
       {
         "@type": "HowToStep",
         "name": "Pay the Booking Fee",
-        "text": "Pay the 30% booking fee via M-Pesa Till 3545977 to secure your hike, or pay the full booking amount in advance. Your booking is confirmed after payment is received. Meeting point or arranged pick-up details are shared after the 30% booking fee is received."
+        "text": "For upcoming group hikes, pay the 30% booking fee or full amount via M-Pesa Till 3545977. For private hikes, use M-Pesa Till 5440810. Your booking is confirmed after payment is received. Meeting point or arranged pick-up details are shared after the applicable booking fee is received."
       },
       {
         "@type": "HowToStep",
@@ -228,7 +266,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
       "name": "How do I book an upcoming hike?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Open the Upcoming Hikes page, choose your package or Standard Hike, and add your group, residency and transport. The calculator shows your total and 30% booking fee. Pay the fee via M-Pesa Till 5440810, then confirm on WhatsApp. Upcoming hike dates are fixed, so there is no date to select."
+        "text": "Open the Upcoming Hikes page, choose your package or Standard Hike, and add your group, residency and transport. The calculator shows your total and 30% booking fee. Pay using M-Pesa Till 3545977, then confirm on WhatsApp. Upcoming hike dates are fixed, so there is no date to select."
       }
     },
     {
@@ -277,6 +315,14 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Your booking is confirmed after your 30% booking fee or full payment is received. Meeting point or arranged pick-up details are shared after the 30% booking fee is received. If you paid the 30% fee, pay the remaining balance after meeting your assigned guides and before the hike begins."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long do hikes take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most group hikes last 4–6 hours including breaks and photos. Half-day hikes are 3–4 hours. The exact duration depends on the trail, group pace and weather."
       }
     }
   ]
@@ -332,7 +378,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 </nav>
 
   <!-- NEXT HIKE BADGE -->
- <a href="upcoming-hiking-events.html"
+ <a href="/upcoming-hiking-events.html"
    class="next-hike-badge">
     Loading...
 </a>
@@ -367,6 +413,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
       💳 Private Group Hikes
     </a>
   </div>
+
 </section>
 <!-- ===========================
      BOOKING OPTIONS
@@ -427,19 +474,19 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
         <div class="share-buttons">
            <a href="https://www.facebook.com/sharer/sharer.php?u=https://kijabeadventures.com/upcoming-hiking-events.html"
-             target="_blank" rel="noopener"
+             target="_blank" rel="noopener noreferrer"
              aria-label="Share on Facebook">
             <i class="fab fa-facebook"></i>
           </a>
 
            <a href="https://api.whatsapp.com/send?text=Join%20a%20Kijabe%20Adventures%20x%20Cafe%20Ubuntu%20hike%20https://kijabeadventures.com/upcoming-hiking-events.html"
-             target="_blank" rel="noopener"
+             target="_blank" rel="noopener noreferrer"
              aria-label="Share on WhatsApp">
             <i class="fab fa-whatsapp"></i>
           </a>
 
            <a href="https://x.com/intent/tweet?text=Join%20an%20upcoming%20guided%20hike%20with%20Kijabe%20Adventures&url=https://kijabeadventures.com/upcoming-hiking-events.html"
-             target="_blank" rel="noopener"
+             target="_blank" rel="noopener noreferrer"
              aria-label="Share on X">
            <i class="fa-brands fa-x-twitter"></i>
           </a>
@@ -520,24 +567,39 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
   </div>
 </section>
+
 <!-- ===========================
      HOW IT WORKS
 ============================ -->
-<section class="booking-steps">
-  <h2><i class="fas fa-check-circle" aria-hidden="true"></i> How It Works</h2>
+<section class="booking-steps" id="how-it-works" aria-labelledby="how-it-works-title">
+  <h2 id="how-it-works-title">
+    <i class="fas fa-check-circle" aria-hidden="true"></i>
+    How It Works
+  </h2>
 
   <div class="steps-grid">
 
     <!-- STEP 1 -->
     <div class="step">
-      <div class="step-icon"><i class="fas fa-calendar-check" aria-hidden="true"></i></div>
+      <div class="step-icon">
+        <i class="fas fa-calendar-check" aria-hidden="true"></i>
+      </div>
+
       <h3>1. Choose Your Experience</h3>
-      <p>Join an upcoming group hike or plan a private hike for your group.</p>
+
+      <p>
+        Join an upcoming group hike or plan a private hiking
+        experience for your group.
+      </p>
+
       <div class="step-actions">
-        <a href="/upcoming-hiking-events.html" class="cta-button primary">
+        <a href="/upcoming-hiking-events.html"
+           class="cta-button primary">
           🎉 Join Upcoming Hike
         </a>
-        <a href="/private-group-hikes.html" class="cta-button whatsapp">
+
+        <a href="/private-group-hikes.html"
+           class="cta-button">
           💳 Plan Private Hike
         </a>
       </div>
@@ -545,48 +607,109 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
     <!-- STEP 2 -->
     <div class="step">
-      <div class="step-icon"><i class="fas fa-calculator" aria-hidden="true"></i></div>
-      <h3>2. Calculate &amp; Confirm</h3>
+      <div class="step-icon">
+        <i class="fas fa-calculator" aria-hidden="true"></i>
+      </div>
+
+           <h3>2. Calculate Your Total Hiking Fee &amp; Pay the Booking Fee</h3>
+
       <p>
-        Choose a Café Ubuntu package or a standard hike, add your group and transport, and see your total instantly.
+        Choose a Café Ubuntu package or a standard hiking
+        experience. Add your group size and transport details
+        to calculate your total hiking fee instantly.
       </p>
+
+      <p>
+        Pay a <strong>30% booking fee</strong> for the upcoming hikes and <strong>50% for private hikes</strong> to secure your
+        booking. You can also pay the full amount in advance.
+      </p>
+
       <div class="step-actions">
-        <a href="/upcoming-hiking-events.html" class="cta-button">
+        <a href="/upcoming-hiking-events.html"
+           class="cta-button">
           ⚡ Quick Event Booking
-        </a>
-        <a href="/private-group-hikes.html" class="cta-button">
-          📊 Private Groups
         </a>
       </div>
     </div>
 
     <!-- STEP 3 -->
     <div class="step">
-  <div class="step-icon"><i class="fas fa-money-bill-wave" aria-hidden="true"></i></div>
-  <h3>3. Pay &amp; Secure Your Slot</h3>
-  <p>
-    Pay the <strong>30% booking fee</strong> via M-Pesa to secure your hike, or pay the full booking amount in advance.
-  </p>
-    <p>
-    The payment for the <strong>Upcoming hikes  </strong>should be made using the M-pesa Till <strong>3545977</strong>
-    while the booking for the <strong>Private hikes:</strong> should be made using the M-pesa Till <strong>5440810</strong>
- </p>
-  <p>
-    Your booking is confirmed after payment is received. Meeting point or arranged pick-up details are shared after the 30% booking fee is received.
-  </p>
-</div>
+      <div class="step-icon">
+        <i class="fas fa-money-bill-wave" aria-hidden="true"></i>
+      </div>
+
+      <h3>3. Confirm Your Booking &amp; Secure Your Slot</h3>
+
+      <p>
+        Make your M-Pesa payment using the correct Till number
+        for your selected hiking experience:
+      </p>
+
+      <div class="payment-methods">
+
+        <div class="payment-method">
+          <h4>Upcoming Group Hikes</h4>
+          <p>
+            M-Pesa Till:
+            <strong class="payment-till">3545977</strong>
+          </p>
+        </div>
+
+        <div class="payment-method">
+          <h4>Private Group Hikes</h4>
+          <p>
+            M-Pesa Till:
+            <strong class="payment-till">5440810</strong>
+          </p>
+        </div>
+
+      </div>
+
+      <p>
+        Your booking is confirmed after payment is received.
+        Meeting-point or arranged pick-up details are shared
+        after your 30% booking fee has been received.
+      </p>
+
+      <div class="step-actions">
+        <a href="/private-group-hikes.html"
+           class="cta-button">
+          💳 Private Group Hikes
+        </a>
+      </div>
+    </div>
 
     <!-- STEP 4 -->
     <div class="step">
-      <div class="step-icon"><i class="fas fa-hiking" aria-hidden="true"></i></div>
-      <h3>4. Show Up &amp; Hike</h3>
+      <div class="step-icon">
+        <i class="fas fa-hiking" aria-hidden="true"></i>
+      </div>
+
+      <h3>4. Show Up &amp; Enjoy the Hike</h3>
+
       <p>
-        Meet your assigned guides at the communicated meeting or pick-up point. If you paid the 30% booking fee, pay the remaining balance after meeting your guides and before the hike begins. Then enjoy your guided hiking experience across Kenya's beautiful trails.
+        Meet your assigned guides at the communicated meeting
+        or pick-up point. If you paid the 30% booking fee,
+        settle the remaining balance after meeting your guides
+        and before the hike begins.
+      </p>
+
+      <p>
+        Then relax, explore and enjoy a safe, memorable guided
+        hiking experience across Kenya's beautiful trails.
       </p>
     </div>
 
   </div>
+
+  <p class="pickup-note">
+    <i class="fas fa-map-pin" aria-hidden="true"></i>
+    Shared pickup available from Thika, Nairobi and Kikuyu.
+  </p>
+
 </section>
+
+
 
 <!-- ===========================
      POPULAR PACKAGES
@@ -707,7 +830,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
    <article class="trail-card">
 
-    <a href="/blogs/old-kijabe-township.html" aria-label="Complete Kijabe Hills Hiking Guide">
+    <a href="/blogs/kijabe-hills-hiking-guide.html" aria-label="Complete Kijabe Hills Hiking Guide">
         <img
             src="images/kijabe-hills.webp"
             alt="Guided hike through Kijabe Hills overlooking the Great Rift Valley"
@@ -726,10 +849,10 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
           <span class="trail-detail">3–5 hrs</span>
         </div>
         <a href="/private-group-hikes.html" class="cta-button primary trail-cta">
-          book private group hike
+          Book Private Group Hike
         </a>
 
-        <a href="/blogs/old-kijabe-township.html" class="cta-button primary trail-cta">
+        <a href="/blogs/kijabe-hills-hiking-guide.html" class="cta-button primary trail-cta">
             Read Complete Guide →
         </a>
     </div>
@@ -938,6 +1061,13 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
       </div>
     </details>
 
+    <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <summary itemprop="name">How long do hikes take?</summary>
+      <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <p itemprop="text">Most group hikes last 4–6 hours including breaks and photos. Half-day hikes are 3–4 hours. The exact duration depends on the trail, group pace and weather.</p>
+      </div>
+    </details>
+
   </div>
 </section>
 
@@ -955,7 +1085,7 @@ Planning your next outdoor adventure? Explore our expert hiking guides, destinat
     <a href="/private-group-hikes.html">Private Group Hiking Packages</a>
     <a href="/gallery.html">Hiking Gallery</a>
    <a href="/mount-longonot-hike.html">Mount Longonot Hike</a>
-    <a href="/blogs/old-kijabe-township.html">Complete Kijabe Hills Hiking Guide</a>
+    <a href="/blogs/kijabe-hills-hiking-guide.html">Complete Kijabe Hills Hiking Guide</a>
     <a href="/blogs/hire-local-guide-kijabe-hills.html">Why Hire a Local Guide for Kijabe Hills Hiking</a>
 <a href="/blogs/blog-scavenger-hunt-hikes.html">How to Plan a Fun Scavenger Hunt Hike</a>
 <a href="/blogs/blog-mountain-climbing-prep.html">Complete Guide to Mount Longonot Hiking</a>

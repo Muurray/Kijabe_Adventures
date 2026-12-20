@@ -312,6 +312,17 @@ nav a.active {
     margin-top: 1rem;
 }
 
+.pickup-note {
+    margin: 1.25rem 0 0;
+    color: white;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+.pickup-note i {
+    margin-right: 0.35rem;
+}
+
 /* Individual step cards */
 .step {
     background: white;
