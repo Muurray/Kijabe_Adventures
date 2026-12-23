@@ -3269,6 +3269,72 @@ hero-stats span{
   }
 }
 
+.priority-needs,
+.partnership-opps {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.priority-needs .section-intro,
+.partnership-opps .section-intro {
+  max-width: 800px;
+  margin: 0 auto 2rem;
+  text-align: center;
+  line-height: 1.7;
+}
+
+.needs-grid,
+.partnership-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.partnership-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.needs-grid > div,
+.partnership-grid > div {
+  box-sizing: border-box;
+  padding: 1.5rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.needs-grid h3,
+.partnership-grid h3 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.needs-grid p,
+.partnership-grid p {
+  line-height: 1.65;
+}
+
+.needs-grid ul,
+.partnership-grid ul {
+  margin: 0.75rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.needs-grid li,
+.partnership-grid li {
+  margin: 0.35rem 0;
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .needs-grid,
+  .partnership-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .project-grid {
   display: grid;
   grid-template-columns: 280px 1fr;
