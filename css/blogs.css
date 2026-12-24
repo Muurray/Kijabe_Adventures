@@ -3187,8 +3187,13 @@ body > header {
 }
 
 .blog-page .blog-post section {
+  display: flow-root;
   margin-block: 0;
   padding-block: 0;
+}
+
+.blog-page .blog-post section + section {
+  margin-block: 0;
 }
 
 .blog-page .blog-post section > :first-child {
@@ -3197,6 +3202,10 @@ body > header {
 
 .blog-page .blog-post section > :last-child {
   margin-block-end: 0;
+}
+
+.blog-page .blog-post .article-introduction > :last-child {
+  clear: both;
 }
 
 .blog-page .blog-post section.blog-cta {
@@ -3222,4 +3231,49 @@ body > header {
 .blog-page p a[href^="/blogs/"]:not([class]):hover {
     color: #1b5e20;
     text-decoration-thickness: 2px;
+}
+/* Constrain floated figures inside blog content */
+.blog-content figure.float-left,
+.blog-content figure.float-right {
+  max-width: 45%;
+  width: 45%;
+  margin-top: 0.25rem;
+  margin-bottom: 1rem;
+}
+
+.blog-content figure.float-left {
+  float: left;
+  margin-right: 1.5rem;
+}
+
+.blog-content figure.float-right {
+  float: right;
+  margin-left: 1.5rem;
+}
+
+/* Make sure the image inside the figure scales to the figure width */
+.blog-content figure.float-left img,
+.blog-content figure.float-right img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+/* Prevent the next section/paragraph from leaving a blank gap */
+.blog-content section::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* Mobile: stop floating so text isn't squeezed into a narrow strip */
+@media (max-width: 768px) {
+  .blog-content figure.float-left,
+  .blog-content figure.float-right {
+    float: none;
+    width: 100%;
+    max-width: 100%;
+    margin: 1.5rem auto;
+  }
 }
